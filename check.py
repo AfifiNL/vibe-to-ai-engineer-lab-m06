@@ -11,7 +11,7 @@ failed = 0
 print(f"{'CHECK':34} RESULT  WHY")
 for name, ok, why in checks.run():
     if not ok and name in KNOWN:
-        print(f"{name:34} KNOWN   {why}; fixed in {KNOWN[name]}")
+        print(f"{name:34} KNOWN   {why}; {KNOWN[name]}")
         continue
     failed += not ok
     print(f"{name:34} {'PASS' if ok else 'FAIL'}    {why}")

@@ -1,6 +1,8 @@
 {
- "why": "Our own budgets for one customer answer (every model call it needs), chosen on 27 Nov 2026 from the release scores of version 5 with some room. Cost: estimated dollars for 1,000 answers on the model in settings.json at the prices in prices.json. Waiting time: seconds as recorded live through the Claude command line tool (it adds its own start-up time to every call).",
+ "why": "Our own budgets for one customer answer (every model call it needs), chosen on 27 Nov 2026 from the release scores of version 5 with some room. Cost: estimated dollars for 1,000 answers on the model in settings.json at the prices in prices.json. Waiting time: seconds as recorded live through the Claude command line tool (it adds its own start-up time to every call). Module 6 adds two limits for the running assistant, read by watch.py from the log: the day's estimated cost (an alarm, chosen by us: far above a normal day of this small shop, so it rings only when something runs away) and the share of answers that fell back to the support address.",
  "cost_per_1000_answers": 0.35,
  "median_seconds": 16,
- "slowest_seconds": 30
+ "slowest_seconds": 30,
+ "daily_cost_alarm": 1.0,
+ "fallback_alarm_share": 0.05
 }

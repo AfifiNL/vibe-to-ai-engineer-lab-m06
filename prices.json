@@ -3,8 +3,25 @@
  "source": "https://platform.claude.com/docs/en/about-claude/pricing",
  "read_on": "2026-11-27",
  "models": {
-  "claude-haiku-5-5": {"name": "Claude Haiku 5.5", "input": 0.10, "output": 0.50, "note": "for prompts up to 100,000 tokens"},
-  "claude-sonnet-5-5": {"name": "Claude Sonnet 5.5", "input": 2.00, "output": 10.00},
-  "claude-opus-5-5": {"name": "Claude Opus 5.5", "input": 4.00, "output": 20.00}
- }
+  "claude-haiku-5-5": {
+   "name": "Claude Haiku 5.5",
+   "input": 0.1,
+   "output": 0.5,
+   "note": "for prompts up to 100,000 tokens; caching needs at least 512 tokens to start (prompt caching docs, read 2026-11-27)",
+   "cache_write_5m": 0.125,
+   "cache_write_1h": 0.2,
+   "cache_read": 0.01
+  },
+  "claude-sonnet-5-5": {
+   "name": "Claude Sonnet 5.5",
+   "input": 2.0,
+   "output": 10.0
+  },
+  "claude-opus-5-5": {
+   "name": "Claude Opus 5.5",
+   "input": 4.0,
+   "output": 20.0
+  }
+ },
+ "caching_source": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
 }

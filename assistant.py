@@ -101,9 +101,25 @@ def answer(question):
 SAFE = {"answer": "Thank you for your message. A colleague will reply to you by email.", "category": "other", "needs_human": True, "sources": []}
 
 
+# When the model does not answer (an error, or too slow), the customer still gets an answer: the support address.
+FALLBACK = {"answer": "Sorry, our assistant cannot answer right now. Please email support@larkfield-lamps.example and a colleague "
+                      "will reply.", "category": "other", "needs_human": True, "sources": []}
+
+
 def reply(question):
-    raw, _ = run(question)
+    """What the helpdesk receives, and one line in the log (oplog.py) for every answer."""
+    import oplog
+    start = len(model.CALLS)
+    try:
+        raw, trace = run(question)
+    except model.ModelDown as e:
+        data = dict(FALLBACK)
+        oplog.write(question, VERSION, data, "fallback", model.CALLS[start:])
+        return data, f"(the model did not answer: {e}; the customer gets the support address)"
     data, problem = contract.read(raw)
     if data is None:
+        oplog.write(question, VERSION, SAFE, "rejected", model.CALLS[start:])
         return dict(SAFE), f"(rejected by the contract check: {problem}; a colleague takes over)"
-    return data, "(passed the contract check)"
+    outcome = "guard" if trace.get("blocked") else ("handed over" if data["needs_human"] else "answered")
+    line = oplog.write(question, VERSION, data, outcome, model.CALLS[start:])
+    return data, f"(passed the contract check; logged: {line['outcome']}, ${line['cost_usd']:.6f}, {line['seconds']} s)"

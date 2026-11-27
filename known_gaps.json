@@ -1,4 +1,4 @@
 {
- "why": "Checks that still fail on purpose, with the module that fixes them.",
- "size: tokens per question": "module 6: caching (the brief and the section list are the same text on every question)"
+ "why": "Checks that still fail on purpose, with the reason. Until module 6 the size line said it would be fixed in module 6 by caching; module 6 measured that and corrected the note.",
+ "size: tokens per question": "caching cannot fix this: cached text still fills the context window (Anthropic docs, read 27 Nov 2026); it only makes the repeated part cheaper (cache.py). Fix: send less, not made yet"
 }

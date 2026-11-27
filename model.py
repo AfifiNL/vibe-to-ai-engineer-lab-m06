@@ -6,6 +6,7 @@ Which model answers is set in settings.json:
   "anthropic"   the Anthropic API through the official Python package (needs ANTHROPIC_API_KEY in a .env file
                 that never appears on screen)
   "claude-cli"  the Claude command line tool signed in on this computer (how the course recorded its replies)
+  "down"        a model that does not answer (raises ModelDown): to test the fallback in ops_check.py
   "record-missing" replay when a recording exists; ask the Claude command line tool only for prompts that have none,
                 and save those (so a change re-records only what it changed, never a reply that already exists)
 Set "record": true to save every live reply into recordings/ for later replay.
@@ -30,6 +31,10 @@ class NoRecording(Exception):
     pass
 
 
+class ModelDown(Exception):
+    """The model did not answer: an error, or no answer within the time limit (settings.json "timeout_seconds")."""
+
+
 CALLS = []          # one entry per model call in this run: key, chars_in, chars_out, seconds (as recorded), replayed
 
 
@@ -51,6 +56,8 @@ def ask(system, messages, provider=None):
         rec = json.loads(f.read_text())
         CALLS.append({"key": k, "chars_in": sent, "chars_out": len(rec["reply"]), "seconds": rec.get("seconds"), "replayed": True})
         return rec["reply"]
+    if provider == "down":
+        raise ModelDown("simulated: the model did not answer")
     record = SETTINGS.get("record") or provider == "record-missing"
     if provider == "record-missing":
         provider = "claude-cli"
@@ -59,14 +66,21 @@ def ask(system, messages, provider=None):
     if provider == "anthropic":
         import anthropic                                            # pip install anthropic
         client = anthropic.Anthropic()                              # reads ANTHROPIC_API_KEY
-        r = client.messages.create(model=model, max_tokens=SETTINGS["max_tokens"], system=system, messages=messages)
+        try:
+            r = client.messages.create(model=model, max_tokens=SETTINGS["max_tokens"], system=system, messages=messages,
+                                       timeout=SETTINGS.get("timeout_seconds", 30))
+        except anthropic.APIError as e:                         # overloaded, rate limited, timed out, ...
+            raise ModelDown(f"{type(e).__name__}: {e}") from e
         reply = r.content[0].text
     elif provider == "claude-cli":
         prompt = "\n\n".join(m["content"] for m in messages if m["role"] == "user")
         with tempfile.TemporaryDirectory() as empty:                # an empty folder: no project files reach the model
-            out = subprocess.run(["claude", "-p", "--no-session-persistence", "--model", model, "--system-prompt", system,
-                                  "--tools", "", "--output-format", "json", prompt],
-                                 cwd=empty, capture_output=True, text=True, timeout=300)
+            try:
+                out = subprocess.run(["claude", "-p", "--no-session-persistence", "--model", model, "--system-prompt", system,
+                                      "--tools", "", "--output-format", "json", prompt],
+                                     cwd=empty, capture_output=True, text=True, timeout=SETTINGS.get("timeout_seconds", 300))
+            except subprocess.TimeoutExpired as e:
+                raise ModelDown(f"no answer within {e.timeout} s") from e
         data = json.loads(out.stdout)
         if data.get("is_error"):
             raise RuntimeError(data.get("result"))
