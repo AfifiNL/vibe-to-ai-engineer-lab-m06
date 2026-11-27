@@ -414,7 +414,9 @@
   "no information",
   "isn't in our",
   "not in our documents",
-  "not mentioned"
+  "not mentioned",
+  "don't have any information",
+  "do not have any information"
  ],
  "unknown_order_pass_if_any": [
   "can't find",

@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:21",
+ "seconds": 5.1,
+ "question": "rranty covers faults in the lamp body, wiring, switch and lamp holder, but light bulbs are sold separately and aren't part of that cover. Please check the product page of your bulb for its own guarantee from the bulb maker. If the lamp itself develops a fault, we're happy to help under the warranty.",
+ "reply": "{\"reason\": \"The answer correctly says bulbs are sold separately and not covered by the lamp warranty, points to the bulb's own maker guarantee on its product page, and makes no claims not found in the shop documents.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 227,
+  "thinking_tokens": 144,
+  "api_ms": 1588
+ }
+}

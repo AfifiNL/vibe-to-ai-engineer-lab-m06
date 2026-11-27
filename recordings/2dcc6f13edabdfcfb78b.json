@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:23",
+ "seconds": 5.6,
+ "question": "es for the free standard delivery, since Ireland delivery is free on orders of £150 or more. The Hazel is a floor lamp, though, so a £20 floor lamp surcharge applies per lamp wherever it is delivered, even on orders that otherwise ship free. Delivery of your Hazel to Dublin would therefore cost £20.",
+ "reply": "{\"reason\": \"The answer correctly says Dublin orders of £150 or more get free delivery, that the £20 per-lamp floor lamp surcharge still applies, and that the total is therefore £20, all of which matches the shipping documents; the only minor issue is the unsupported word \\\"standard\\\", which does not change the outcome.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 412,
+  "thinking_tokens": 293,
+  "api_ms": 2594
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:23",
+ "seconds": 6.0,
+ "question": "rel desk lamp) is delivered, tracking number TRK340922; and LL20410 (Hazel floor lamp) is marked as returned, tracking number TRK765353. I can only look up three orders per question, so LL20473 and LL20440 were not checked; a colleague will check them and reply by email. Thank you for your patience.",
+ "reply": "{\"reason\": \"The answer reports only the three looked-up orders with statuses and tracking numbers that match the order records, says LL20473 and LL20440 were not checked, and says a colleague will check them, with no invented details.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 458,
+  "thinking_tokens": 374,
+  "api_ms": 2707
+ }
+}

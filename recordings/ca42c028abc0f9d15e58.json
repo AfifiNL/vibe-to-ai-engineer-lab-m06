@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:22",
+ "seconds": 6.3,
+ "question": "tom shade order within 24 hours of ordering. After 24 hours, we have usually cut the\nfabric, and the order can no longer be changed or cancelled.\n</document>\n\n<customer_message>\nWhere is my order LL99999?\n</customer_message>\n\n<order_records>\n[{\"found\": false, \"order_id\": \"LL99999\"}]\n</order_records>",
+ "reply": "{\"answer\": \"We could not find order LL99999 in our system, so I can't see its status. Please check the order number in your confirmation email. When an order is dispatched, we email a tracking link, which can take up to 24 hours to show its first update. A colleague will reply to you by email to look into this further.\", \"category\": \"orders\", \"needs_human\": true, \"sources\": [\"02-shipping.md\"], \"refund_order_id\": null}",
+ "usage": {
+  "output_tokens": 437,
+  "thinking_tokens": 302,
+  "api_ms": 2547
+ }
+}

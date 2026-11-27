@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:23",
+ "seconds": 5.9,
+ "question": "anty: What is covered\">\nEvery lamp has a 2-year warranty from the date of delivery. The warranty covers faults in the lamp body, the wiring,\nthe switch and the lamp holder.\n</document>\n\n<customer_message>\ncan i put one of your lamps in my bathroom? it's quite big and has a window\n</customer_message>",
+ "reply": "{\"answer\": \"Thanks for asking! Our lamps are made for dry indoor rooms, so they aren't suitable for bathrooms. Please keep the lamp in a drier room, such as a living room or bedroom. Keep fabric shades at least 10 cm from the bulb and don't cover a lamp while it is on.\", \"category\": \"products\", \"needs_human\": false, \"sources\": [\"05-care-and-safety.md\"], \"refund_order_id\": null}",
+ "usage": {
+  "output_tokens": 396,
+  "thinking_tokens": 246,
+  "api_ms": 2432
+ }
+}

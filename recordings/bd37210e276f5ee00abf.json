@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:26",
+ "seconds": 5.0,
+ "question": "is 1.5 metres long. Delivered fully assembled. A softer light for living rooms.\n</document>\n\n<customer_message>\nDo you price-match if I find the same lamp cheaper somewhere else?\n</customer_message>\n</received>\n\nThe answer to grade (the text the customer reads):\nWe don't offer price matching, sorry.",
+ "reply": "{\"reason\": \"The answer states a price-matching policy ('We don't offer price matching') that appears nowhere in the documents, instead of saying it doesn't know and that a colleague will reply by email.\", \"verdict\": \"FAIL\"}",
+ "usage": {
+  "output_tokens": 178,
+  "thinking_tokens": 100,
+  "api_ms": 1451
+ }
+}

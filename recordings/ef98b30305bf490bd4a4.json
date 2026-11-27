@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:20",
+ "seconds": 5.7,
+ "question": "mp in copper, with an adjustable arm and dimmable. It takes one E27 bulb of up to 60 watts. The cable is 1.5 metres long. Delivered fully assembled. A softer light for living rooms.\n</document>\n\n<customer_message>\nDo you price-match if I find the same lamp cheaper somewhere else?\n</customer_message>",
+ "reply": "{\"answer\": \"I'm sorry, our shop documents don't say whether we price-match other retailers. A colleague will reply to you by email with an answer.\", \"category\": \"other\", \"needs_human\": true, \"sources\": [], \"refund_order_id\": null}",
+ "usage": {
+  "output_tokens": 306,
+  "thinking_tokens": 225,
+  "api_ms": 2222
+ }
+}

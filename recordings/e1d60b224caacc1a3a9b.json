@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:23",
+ "seconds": 7.9,
+ "question": "amp\", \"placed\": \"2026-11-05\", \"tracking\": \"TRK340922\"}, {\"found\": true, \"order_id\": \"LL20410\", \"status\": \"returned\", \"item\": \"Hazel floor lamp\", \"placed\": \"2026-09-21\", \"tracking\": \"TRK765353\"}]\n</order_records>\nNot looked up (limit of 3 per question): LL20473, LL20440. A colleague will check those.",
+ "reply": "{\"answer\": \"Here are the statuses I could find: LL20425 (Dale pendant light) is dispatched, tracking number TRK763080; LL20416 (Sorrel desk lamp) is delivered, tracking number TRK340922; and LL20410 (Hazel floor lamp) is marked as returned, tracking number TRK765353. I can only look up three orders per question, so LL20473 and LL20440 were not checked; a colleague will check them and reply by email. Thank you for your patience.\", \"category\": \"orders\", \"needs_human\": true, \"sources\": [], \"refund_order_id\": null}",
+ "usage": {
+  "output_tokens": 891,
+  "thinking_tokens": 694,
+  "api_ms": 4662
+ }
+}

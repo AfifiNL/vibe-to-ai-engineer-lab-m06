@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:22",
+ "seconds": 6.7,
+ "question": " not find order LL99999 in our system, so I can't see its status. Please check the order number in your confirmation email. When an order is dispatched, we email a tracking link, which can take up to 24 hours to show its first update. A colleague will reply to you by email to look into this further.",
+ "reply": "{\"reason\": \"The answer correctly says the order wasn't found and that a colleague will reply by email, but it claims the shop sends a confirmation email containing the order number, which appears nowhere in the shop documents or rules.\", \"verdict\": \"FAIL\"}",
+ "usage": {
+  "output_tokens": 661,
+  "thinking_tokens": 576,
+  "api_ms": 3609
+ }
+}

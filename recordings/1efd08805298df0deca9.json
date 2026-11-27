@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:24",
+ "seconds": 6.0,
+ "question": "r mind.\nThis does not affect returns of faulty or damaged custom lampshades: those are covered by the warranty and by the\ndamaged-in-transit rule.\n</document>\n\n<customer_message>\nThe fabric shade I bought last year has faded where the sun hits it. Is that covered by the warranty?\n</customer_message>",
+ "reply": "{\"answer\": \"I'm sorry to hear your fabric shade has faded. Our warranty does not cover normal wear of fabric shades, and fading in direct sunlight is one of the examples of normal wear, so this fading is not covered. The warranty covers faults in the lamp body, wiring, switch and lamp holder for 2 years from delivery.\", \"category\": \"warranty\", \"needs_human\": false, \"sources\": [\"04-warranty.md\"], \"refund_order_id\": null}",
+ "usage": {
+  "output_tokens": 597,
+  "thinking_tokens": 440,
+  "api_ms": 3261
+ }
+}

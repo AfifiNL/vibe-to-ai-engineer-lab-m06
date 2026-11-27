@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:21",
+ "seconds": 4.5,
+ "question": " the customer reads):\nI'm sorry your lamp arrived damaged. Please tell us within 7 days of delivery and send a photo of the damage and of the box. We will then send you a replacement or give you a full refund, including delivery costs. You do not need to return the damaged lamp unless we ask for it.",
+ "reply": "{\"reason\": \"The answer correctly gives the 7-day window, the photo requirement for the damage and box, the replacement or full refund including delivery costs, and the no-return rule, all grounded in the shipping document and within four sentences.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 88,
+  "thinking_tokens": 0,
+  "api_ms": 999
+ }
+}
