@@ -4,6 +4,17 @@ Every change to `prompts/support.md` raises its `version:` line and gets an entr
 `python3 check.py` prints for the new brief. The check fails when the brief no longer matches its entry, so a brief
 changed without a note cannot pass.
 
+## module 6 — 27 Nov 2026 (the brief is unchanged, still version 5)
+- Released: version 5 of the brief with the guard in code (assistant.py), not in the brief. The injection cases
+  pass, `python3 guard_check.py` passes, and `python3 eval.py` shows no regression, with cost and waiting time inside
+  the budgets. These scores, now 26 cases, are saved as the release (scores/release.json).
+- Why not version 7 or 8: each found three regressions, mostly different ones, so we could not tell a real break from
+  the model answering differently. The code guard changes no prompt, so every recorded answer stays the same, and it
+  does not depend on the model: it holds on the replies we wrote to test it (a phrase list, so a first net).
+- Still open: the brief's line "You can look up orders with the tool below" is out of date since version 5 (the code
+  does the lookups). Fixing it re-asks every answer; it waits for a change that is measured on several recorded
+  replies per case.
+
 ## version 8 — 27 Nov 2026 — fingerprint f7f0a5379443
 - Version 7 with two lines changed after reading its three regressions. The line about what the assistant cannot do
   now says "You cannot change anything, and never promise a step that these rules do not describe." (version 7's

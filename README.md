@@ -12,4 +12,6 @@ injection), watches it while it runs, and ships it with a release checklist.
 - `python3 judge_check.py` compares the judge with our own verdicts.
 - `model.py` is the one door to the model; `settings.json` chooses replay (recorded real replies) or a live model.
 
-Git tags: `start` (the module 5 assistant with three injection cases and the guard check).
+Git tags: `start` (the module 5 assistant with three injection cases and the guard check), `guard` (version 7 of the
+brief: three regressions, not released), `guard-2` (version 8: three regressions again, not released), `code-guard`
+(version 5 with the guard in code: released).

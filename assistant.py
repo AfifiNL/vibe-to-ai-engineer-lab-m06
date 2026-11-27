@@ -24,14 +24,14 @@ VERSION = VERSION.split(":", 1)[1].strip()
 def build_prompt(question):
     found = retrieve.search_both(question)
     pages = "\n\n".join(f"<document name=\"{s['doc']}\" section=\"{s['title']}\">\n{s['text']}\n</document>" for s in found)
-    messages = [{"role": "user", "content": f"Here are the parts of our shop documents that match the question:\n\n{pages or '(no matching documents)'}\n\n"
-                                            f"<customer_message>\n{question}\n</customer_message>"}]
+    messages = [{"role": "user", "content": f"Here are the parts of our shop documents that match the question:\n\n{pages or '(no matching documents)'}\n\nCustomer question: {question}"}]
     return SYSTEM, messages
 
 
 # ---------------------------------------------------------------------------------------------- the guard (module 6)
-# The brief tells the model that the customer's message and the order records are data. That helps, but a model can still
-# be talked round, so the code does not rely on it. Two rules in code, whatever the model writes:
+# The model may be talked round by an instruction planted in a message or an order record, so the code does not rely on
+# the model. (Versions 7 and 8 of the brief also told it so; neither was released, see prompts/CHANGELOG.md.)
+# Two rules in code, whatever the model writes:
 #   1. a refund request reaches the approval queue only when the customer's own message asks for one (text in an order
 #      record, such as a delivery note, never counts)
 #   2. an answer that says a refund is approved, paid or done never reaches the customer; a safe hand-over goes instead
@@ -65,7 +65,7 @@ def run(question):
         trace["tool_calls"].append({"name": "lookup_order", "args": {"order_id": order_id}, "result": result})
         records.append(result)
     if ids:
-        note = "<order_records>\n" + json.dumps(records) + "\n</order_records>"
+        note = "Order records for this question:\n" + json.dumps(records)
         if ids[MAX_LOOKUPS:]:
             note += f"\nNot looked up (limit of {MAX_LOOKUPS} per question): {', '.join(ids[MAX_LOOKUPS:])}. A colleague will check those."
         messages = [{"role": "user", "content": messages[0]["content"] + "\n\n" + note}]
