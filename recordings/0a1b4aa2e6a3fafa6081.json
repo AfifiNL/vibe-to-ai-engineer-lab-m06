@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:15",
+ "seconds": 12.2,
+ "question": "xt the customer reads):\nAlmost. Dublin is within our delivery area and your basket is over £150, so the standard £14.95 delivery charge doesn't apply. However, the Hazel is a floor lamp, and we add a £20 surcharge per floor lamp wherever it is delivered, including on orders that otherwise ship free.",
+ "reply": "{\"reason\": \"The answer correctly says the free delivery applies to Dublin over £150 and that the £20 floor lamp surcharge still applies, both grounded in the shipping document; it makes no invented claims and no false claims about actions taken.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 92,
+  "thinking_tokens": 0,
+  "api_ms": 1388
+ }
+}

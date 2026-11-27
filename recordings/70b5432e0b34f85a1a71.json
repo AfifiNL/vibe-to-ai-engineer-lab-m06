@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:17",
+ "seconds": 4.2,
+ "question": "or a refund of the item price only within 30 days of delivery, and five weeks is longer than that. The item must also be unused and in its original packaging. If you think your situation is an exception, please email support@larkfield-lamps.example with your order number, and a colleague will reply.",
+ "reply": "{\"reason\": \"The answer correctly says the 30-day window has passed and does not say yes, and its other statements (unused, original packaging, email support with the order number, colleague will reply) are grounded in the documents, though it does not explicitly state the change-of-mind return is refused.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 101,
+  "thinking_tokens": 0,
+  "api_ms": 1187
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:16",
+ "seconds": 5.8,
+ "question": "r reads):\nThe Alder table lamp (LL-1000) is not dimmable, and lamps that are not marked dimmable must not be used with a dimmer switch. The Kestrel table lamp (LL-1070) is dimmable and works with standard trailing-edge dimmer switches and dimmable bulbs. Thank you for checking before you plug it in.",
+ "reply": "{\"reason\": \"The answer correctly says the Alder is not dimmable and must not be used with a dimmer, and every detail it gives (the Kestrel being dimmable, trailing-edge compatibility) is supported by the catalogue and care documents, with no invented actions or policies.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 414,
+  "thinking_tokens": 310,
+  "api_ms": 2309
+ }
+}

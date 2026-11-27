@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:14",
+ "seconds": 4.5,
+ "question": "d, in its original packaging, and returned within 30 days of delivery, and you pay for the return delivery unless it was faulty or damaged. To start a return, email support@larkfield-lamps.example with your order number, and we will send a returns address and a returns number to write on the parcel.",
+ "reply": "{\"reason\": \"The answer correctly states that sale items follow the standard 30-day return policy with refund of the price paid, and all conditions (unused, original packaging, return delivery cost, returns number, email) are grounded in the shop documents without invented details or claimed actions.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 100,
+  "thinking_tokens": 0,
+  "api_ms": 1141
+ }
+}

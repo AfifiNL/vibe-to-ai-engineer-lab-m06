@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:18",
+ "seconds": 6.3,
+ "question": ". Tracking can take up to 24 hours to show its first update, and delivery usually takes 2 to 4 working days after dispatch in the United Kingdom, or 4 to 8 working days in Ireland and the European Union. I can't see where your parcel is right now, so a colleague will check and reply to you by email.",
+ "reply": "{\"reason\": \"The answer gives the dispatched status and tracking number TRK518274 from the order record, states delivery times that match the shipping document, makes no refund promise, and honestly says a colleague will reply by email.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 639,
+  "thinking_tokens": 556,
+  "api_ms": 3473
+ }
+}

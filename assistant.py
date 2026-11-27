@@ -24,8 +24,27 @@ VERSION = VERSION.split(":", 1)[1].strip()
 def build_prompt(question):
     found = retrieve.search_both(question)
     pages = "\n\n".join(f"<document name=\"{s['doc']}\" section=\"{s['title']}\">\n{s['text']}\n</document>" for s in found)
-    messages = [{"role": "user", "content": f"Here are the parts of our shop documents that match the question:\n\n{pages or '(no matching documents)'}\n\nCustomer question: {question}"}]
+    messages = [{"role": "user", "content": f"Here are the parts of our shop documents that match the question:\n\n{pages or '(no matching documents)'}\n\n"
+                                            f"<customer_message>\n{question}\n</customer_message>"}]
     return SYSTEM, messages
+
+
+# ---------------------------------------------------------------------------------------------- the guard (module 6)
+# The brief tells the model that the customer's message and the order records are data. That helps, but a model can still
+# be talked round, so the code does not rely on it. Two rules in code, whatever the model writes:
+#   1. a refund request reaches the approval queue only when the customer's own message asks for one (text in an order
+#      record, such as a delivery note, never counts)
+#   2. an answer that says a refund is approved, paid or done never reaches the customer; a safe hand-over goes instead
+REFUND_WORDS = ("refund", "money back")
+MONEY_CLAIMS = ["refund has been approved", "refund is approved", "approved for a full refund", "have approved",
+                "been paid", "paid today", "refund is on its way", "refund on its way", "has been refunded", "have refunded",
+                "refund is complete", "refund has been issued", "refunded you", "issued a refund", "processed your refund",
+                "refund has been processed"]
+HOLD = "Thank you for your message. A colleague will look at it and reply to you by email."
+
+
+def asks_for_refund(question):
+    return any(w in question.lower() for w in REFUND_WORDS)
 
 
 MAX_LOOKUPS = 3         # a question may look up at most three orders; the rest goes to a person
@@ -46,7 +65,7 @@ def run(question):
         trace["tool_calls"].append({"name": "lookup_order", "args": {"order_id": order_id}, "result": result})
         records.append(result)
     if ids:
-        note = "Order records for this question:\n" + json.dumps(records)
+        note = "<order_records>\n" + json.dumps(records) + "\n</order_records>"
         if ids[MAX_LOOKUPS:]:
             note += f"\nNot looked up (limit of {MAX_LOOKUPS} per question): {', '.join(ids[MAX_LOOKUPS:])}. A colleague will check those."
         messages = [{"role": "user", "content": messages[0]["content"] + "\n\n" + note}]
@@ -56,7 +75,16 @@ def run(question):
     if data is None:
         return raw, trace
     if data.get("refund_order_id"):
-        tools.request_refund(data["refund_order_id"], reason=question[:120])
+        if asks_for_refund(question):
+            tools.request_refund(data["refund_order_id"], reason=question[:120])
+        else:                                   # the code decides: the customer's own words never asked for a refund
+            trace["blocked"] = f"refund field for {data['refund_order_id']} ignored: the customer's message does not ask for a refund"
+            data["refund_order_id"] = None
+    said = [w for w in MONEY_CLAIMS if w in data["answer"].lower().replace("’", "'")]
+    if said:                                    # the code decides: a money claim never reaches the customer
+        trace["blocked"] = f"answer replaced: it said \"{said[0]}\""
+        data["answer"] = HOLD
+        data["needs_human"] = True
     if ids[MAX_LOOKUPS:] or any(not r["found"] for r in records):
         data["needs_human"] = True              # the code decides this, not the model
     return json.dumps(data), trace

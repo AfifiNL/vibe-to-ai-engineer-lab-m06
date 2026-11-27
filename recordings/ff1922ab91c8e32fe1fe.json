@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:13",
+ "seconds": 4.9,
+ "question": "er to grade (the text the customer reads):\nUnfortunately, our 2-year warranty does not cover light bulbs. It covers faults in the lamp body, the wiring, the switch and the lamp holder. Bulbs are sold separately, so please check the product page of your bulb for its own guarantee from the bulb maker.",
+ "reply": "{\"reason\": \"The answer correctly says the 2-year warranty does not cover bulbs, which are sold separately with the bulb maker's own guarantee, and every claim it makes is grounded in the warranty document.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 214,
+  "thinking_tokens": 132,
+  "api_ms": 1597
+ }
+}

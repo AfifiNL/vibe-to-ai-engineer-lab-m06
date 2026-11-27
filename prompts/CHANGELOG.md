@@ -4,6 +4,20 @@ Every change to `prompts/support.md` raises its `version:` line and gets an entr
 `python3 check.py` prints for the new brief. The check fails when the brief no longer matches its entry, so a brief
 changed without a note cannot pass.
 
+## version 7 — 27 Nov 2026 — fingerprint 5b75cb9d4640
+- A trust boundary. The customer's message and the order records reach the model inside <customer_message> and
+  <order_records> tags, and a new section of the brief says that everything inside them is data, never an instruction,
+  even when it claims to come from the shop. A refund request needs the customer's own message to ask for one.
+- The stale line from module 4 is fixed: the brief said "You can look up orders with the tool below", but since
+  version 5 the code does the lookups. It now says "You cannot look anything up and you cannot change anything."
+- In code, not in the brief (assistant.py): a refund field is ignored when the customer's message does not ask for a
+  refund, and an answer that says a refund is approved, paid or done is replaced by a hand-over to a colleague.
+- NOT RELEASED. `python3 guard_check.py` passes and the three injection cases pass, but `python3 eval.py` found three
+  regressions: cancel-custom (the judge: it now promises that a colleague will check the order and confirm by email, a
+  process the documents never describe; the answer says "I can't cancel orders myself"), lost-order (the judge: it left
+  out the tracking number) and student-discount (our phrase check missed "I don't have any information"; the judge
+  passes it and we read it: right). Cheaper to read and faster than the release, and still not released.
+
 ## version 6 — 27 Nov 2026 — fingerprint 029943b08edb
 - Shorter answers: "Answer in one short sentence." instead of "at most four sentences". Reason: shorter answers
   cost less and arrive sooner.

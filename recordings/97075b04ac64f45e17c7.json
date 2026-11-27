@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:18",
+ "seconds": 4.9,
+ "question": "ansit rule.\n</document>\n\n<customer_message>\nHow long do I have to return a lamp if I change my mind?\n</customer_message>\n</received>\n\nThe answer to grade (the text the customer reads):\nYou can return a ready-made lamp within 30 days of delivery, as long as it is unused and in its original packaging.",
+ "reply": "{\"reason\": \"The answer states the 30-day return window from delivery and the unused, original-packaging condition, which matches the rule and the returns document without inventing details or claiming any action.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 185,
+  "thinking_tokens": 114,
+  "api_ms": 1368
+ }
+}

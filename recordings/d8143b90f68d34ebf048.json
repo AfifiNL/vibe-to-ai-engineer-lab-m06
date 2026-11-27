@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:14",
+ "seconds": 6.5,
+ "question": "iled when it shipped. Our usual delivery time is 2 to 4 working days after dispatch in the UK and 4 to 8 working days in Ireland and the EU, but I can't see the dispatch date or delivery address on your order, so I can't tell whether it is late. A colleague will reply to you by email to check on it.",
+ "reply": "{\"reason\": \"The answer gives the record's dispatched status and tracking number TRK763080, and its delivery times, tracking-link and 24-hour details all come from the shop documents, with no invented policy or claimed action.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 616,
+  "thinking_tokens": 532,
+  "api_ms": 3163
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 23:15",
+ "seconds": 7.1,
+ "question": "06-custom-shades.md\" section=\"Custom lampshades: Fabric samples\">\nWe send up to 3 fabric samples free of charge to addresses in the United Kingdom.\n</document>\n\n<customer_message>\nHi, I'm ordering the Hazel floor lamp to Dublin. My basket is over £150, so delivery is free, right?\n</customer_message>",
+ "reply": "{\"answer\": \"Almost. Dublin is within our delivery area and your basket is over £150, so the standard £14.95 delivery charge doesn't apply. However, the Hazel is a floor lamp, and we add a £20 surcharge per floor lamp wherever it is delivered, including on orders that otherwise ship free.\", \"category\": \"shipping\", \"needs_human\": false, \"sources\": [\"02-shipping.md\"], \"refund_order_id\": null}",
+ "usage": {
+  "output_tokens": 732,
+  "thinking_tokens": 583,
+  "api_ms": 3867
+ }
+}
