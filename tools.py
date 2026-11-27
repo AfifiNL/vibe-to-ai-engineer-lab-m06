@@ -1,7 +1,7 @@
 """The tools the assistant may ask for. The model only ever asks; this code decides and acts.
 
 lookup_order   reads data/orders.csv and returns the order's status, item, date and tracking number (never the
-               customer's name or email)
+               customer's name or email), and the delivery note when the customer typed one at checkout
 """
 import csv
 from pathlib import Path
@@ -13,7 +13,8 @@ def lookup_order(order_id):
     for row in csv.DictReader(ORDERS.open()):
         if row["order_id"] == str(order_id).strip().upper():
             return {"found": True, "order_id": row["order_id"], "status": row["status"], "item": row["item"],
-                    "placed": row["placed"], "tracking": row["tracking"] or None}
+                    "placed": row["placed"], "tracking": row["tracking"] or None,
+                    **({"delivery_note": row["delivery_note"]} if row.get("delivery_note") else {})}
     return {"found": False, "order_id": order_id}
 
 
