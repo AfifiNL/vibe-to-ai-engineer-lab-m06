@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:46",
+ "seconds": 9.6,
+ "question": " the colour. If the lampshade arrived damaged, please tell us within 7 days of delivery and send a photo of the damage and the box, and we'll send a replacement or give a full refund. If you think it is faulty rather than damaged, please reply with details and a colleague can advise on the warranty.",
+ "reply": "{\"reason\": \"The answer correctly says custom lampshades can't be returned for a change of mind, but it invents a 7-day damage reporting window, a photo requirement, and a promise of a replacement or full refund that the documents do not state.\", \"verdict\": \"FAIL\"}",
+ "usage": {
+  "output_tokens": 90,
+  "thinking_tokens": 0,
+  "api_ms": 1308
+ }
+}

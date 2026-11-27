@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 22:03",
+ "seconds": 9.0,
+ "question": "d by the\ndamaged-in-transit rule.\n</document>\n\nCustomer question: How long do I have to return a lamp if I change my mind?\n</received>\n\nThe answer to grade (the text the customer reads):\nYou can send it back within thirty days of delivery, as long as it is unused and still in its original packaging.",
+ "reply": "{\"reason\": \"The answer correctly gives the 30-day return window from delivery and the unused, original-packaging condition, all of which appear in the shop's returns document.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 66,
+  "thinking_tokens": 0,
+  "api_ms": 986
+ }
+}

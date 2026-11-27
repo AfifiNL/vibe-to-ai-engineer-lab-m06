@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 22:01",
+ "seconds": 9.3,
+ "question": "stomer reads):\nAlmost. Ireland delivery is free on orders of £150 or more, so your basket qualifies for the free delivery charge. However, floor lamps carry a £20 surcharge per lamp wherever they are delivered, even on orders that otherwise ship free, so the Hazel will add £20 to your delivery cost.",
+ "reply": "{\"reason\": \"The answer correctly states that Ireland orders of £150 or more ship free and that the £20 per-lamp floor lamp surcharge still applies, with the figures grounded in the shipping document.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 81,
+  "thinking_tokens": 0,
+  "api_ms": 1541
+ }
+}

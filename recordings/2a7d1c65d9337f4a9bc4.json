@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:10",
+ "seconds": 4.6,
+ "question": "\n23. 06-custom-shades.md | Custom lampshades: Changes and cancellations\n24. 06-custom-shades.md | Custom lampshades: Fabric samples\n25. 07-faq.md | Frequently asked questions\nC. 08-catalogue.md | Product catalogue: one card per lamp (found by keyword search)\n\nQuestion: Do you deliver to Switzerland?",
+ "reply": "[1, 6, 3]"
+}

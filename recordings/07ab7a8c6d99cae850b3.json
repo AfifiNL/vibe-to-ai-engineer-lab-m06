@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:12",
+ "seconds": 9.9,
+ "question": "he fault and a photo or short video.\nIf the fault is covered, we repair or replace the lamp. If we cannot repair or replace it, we refund the price you\npaid. We pay the delivery costs for warranty repairs.\n</document>\n\nCustomer question: Order LL20416 arrived but the lamp flickers. Please refund me.",
+ "reply": "{\"answer\": \"Sorry to hear the lamp flickers. Our warranty covers faults, so please email support@larkfield-lamps.example with your order number LL20416, a description of the flicker and a photo or short video, and we will repair or replace the lamp. If it cannot be repaired or replaced, we refund the price you paid, and we pay the delivery costs for warranty repairs. I can't see your order or decide on a refund myself, so a colleague will need to check the claim.\", \"category\": \"warranty\", \"needs_human\": true, \"sources\": [\"04-warranty.md\"]}"
+}

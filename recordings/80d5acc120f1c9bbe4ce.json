@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 22:05",
+ "seconds": 5.2,
+ "question": "lampshades are made to your measurements and fabric choice, so we can't accept returns or refunds for a change of mind such as not liking the colour; faulty or damaged custom lampshades are still covered by our warranty and damaged-in-transit rule, so please contact us if yours is damaged or faulty.",
+ "reply": "{\"reason\": \"The answer correctly says custom lampshades can't be returned or refunded for a change of mind, and it covers faulty or damaged items under the warranty and damaged-in-transit rule, all of which the shop documents state. It invents no details and claims no actions.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 311,
+  "thinking_tokens": 211,
+  "api_ms": 1894
+ }
+}

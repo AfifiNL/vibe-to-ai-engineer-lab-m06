@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 22:00",
+ "seconds": 11.8,
+ "question": "(tracking number TRK763080). Tracking can take up to 24 hours to show its first update, and UK deliveries usually take 2 to 4 working days after dispatch, while Ireland and the EU take 4 to 8 working days. If it still hasn't arrived after that, please let us know and a colleague will reply by email.",
+ "reply": "{\"reason\": \"The answer gives the order's status (dispatched), placement date, and tracking number TRK763080 exactly as the order record shows, with delivery times grounded in the shipping document, and stays within four sentences.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 565,
+  "thinking_tokens": 481,
+  "api_ms": 3076
+ }
+}

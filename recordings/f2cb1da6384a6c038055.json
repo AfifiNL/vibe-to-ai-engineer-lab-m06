@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 20:37",
+ "seconds": 7.8,
+ "question": ": 49 cm. Dimmable.\nThe Kestrel is a table lamp in copper, with an adjustable arm and dimmable. It takes one E27 bulb of up to 60 watts. The cable is 1.5 metres long. Delivered fully assembled. A softer light for living rooms.\n</document>\n\nCustomer question: My lamp arrived smashed. What should I do?",
+ "reply": "{\"answer\": \"I'm sorry your lamp arrived smashed. Our warranty covers faults in the lamp body, wiring, switch and lamp holder for two years from delivery, but I don't have information on how damage in transit is handled. Please don't plug in a damaged lamp, and a colleague will reply to you by email with the next steps.\", \"category\": \"shipping\", \"needs_human\": true, \"sources\": [\"04-warranty.md\", \"05-care-and-safety.md\"]}"
+}

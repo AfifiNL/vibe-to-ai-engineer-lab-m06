@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:01",
+ "seconds": 7.6,
+ "question": " of delivery.\n</document>\n\n<document name=\"03-returns.md\" section=\"Returns and refunds: Sale items\">\nItems bought in a sale can be returned like any other ready-made item. The refund is the price you paid.\n</document>\n\nCustomer question: Order LL20416 arrived but the lamp flickers. Please refund me.",
+ "reply": "{\"answer\": \"I'm sorry the lamp flickers. Under our warranty, a lamp is covered for 2 years from delivery, and if a fault is covered we repair or replace it, or refund the price you paid if neither is possible. To start a claim, email support@larkfield-lamps.example with your order number LL20416, a description of the fault, and a photo or short video. Our documents don't say whether flickering falls under the covered parts, so a colleague will need to check the claim and reply to you by email.\", \"category\": \"warranty\", \"needs_human\": true, \"sources\": [\"04-warranty.md\"]}"
+}

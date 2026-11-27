@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 20:37",
+ "seconds": 6.0,
+ "question": "es not cover damage from accidents, misuse, or repairs by someone other than Larkfield Lamps. Normal\nwear of fabric shades, such as fading in direct sunlight, is not covered.\n</document>\n\nCustomer question: The bulb in my lamp stopped working after 14 months. Is that covered by your 2-year warranty?",
+ "reply": "{\"answer\": \"Thank you for getting in touch. Our 2-year warranty covers faults in the lamp body, wiring, switch and lamp holder, but our information doesn't say whether bulbs are included, so I can't confirm whether yours is covered. A colleague will reply to you by email with an answer.\", \"category\": \"warranty\", \"needs_human\": true, \"sources\": [\"04-warranty.md\"]}"
+}

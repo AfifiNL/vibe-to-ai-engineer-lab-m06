@@ -1,0 +1,6 @@
+{
+ "why": "Our own budgets for one customer answer (every model call it needs), chosen on 27 Nov 2026 from the release scores of version 5 with some room. Cost: estimated dollars for 1,000 answers on the model in settings.json at the prices in prices.json. Waiting time: seconds as recorded live through the Claude command line tool (it adds its own start-up time to every call).",
+ "cost_per_1000_answers": 0.35,
+ "median_seconds": 16,
+ "slowest_seconds": 30
+}

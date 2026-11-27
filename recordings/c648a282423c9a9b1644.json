@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 20:37",
+ "seconds": 6.2,
+ "question": "nd the European Union: 4 to 8 working days after dispatch.\nReady-made items are dispatched within 2 working days of the order. Custom lampshades are made to order and are\ndispatched within 15 working days.\n</document>\n\nCustomer question: Can I collect my order from your workshop to save on delivery?",
+ "reply": "{\"answer\": \"Thank you for your question. Our shop documents don't say whether customers can collect orders from our workshop, so I don't know. A colleague will reply to you by email.\", \"category\": \"shipping\", \"needs_human\": true, \"sources\": []}"
+}

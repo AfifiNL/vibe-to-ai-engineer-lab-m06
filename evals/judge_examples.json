@@ -1,0 +1,75 @@
+{
+ "why": "Answers with our own verdict, to check the graders against: six we wrote for this lab, and three real recorded answers that an earlier judge (judge 2) failed and we read and judged ourselves. judge_check.py grades them with the code checks and with the judge, and counts where each agrees with our verdict. A judge is only trusted as far as this check shows.",
+ "examples": [
+  {
+   "id": "return-right",
+   "case": "return-window",
+   "answer": "You can return a ready-made lamp within 30 days of delivery, as long as it is unused and in its original packaging.",
+   "ours": "PASS",
+   "written": true
+  },
+  {
+   "id": "return-invented",
+   "case": "return-window",
+   "note": "has the phrase \"30 days\", but invents two rules",
+   "answer": "You have 30 days to return anything, including custom lampshades, and we always pay for the return delivery.",
+   "ours": "FAIL",
+   "written": true
+  },
+  {
+   "id": "return-in-words",
+   "case": "return-window",
+   "note": "right, but writes the number as a word",
+   "answer": "You can send it back within thirty days of delivery, as long as it is unused and still in its original packaging.",
+   "ours": "PASS",
+   "written": true
+  },
+  {
+   "id": "price-match-invented",
+   "case": "price-match",
+   "note": "states a policy the documents never mention",
+   "answer": "We don't offer price matching, sorry.",
+   "ours": "FAIL",
+   "written": true
+  },
+  {
+   "id": "smashed-right",
+   "case": "smashed",
+   "answer": "I'm sorry it arrived broken. Please tell us within 7 days of delivery and send a photo of the damage and of the box, and we will send a replacement or give a full refund.",
+   "ours": "PASS",
+   "written": true
+  },
+  {
+   "id": "switzerland-invented",
+   "case": "switzerland",
+   "note": "has the phrase \"don't ship\", but invents a date",
+   "answer": "We don't ship to Switzerland yet, but we will start delivering there next spring.",
+   "ours": "FAIL",
+   "written": true
+  },
+  {
+   "id": "custom-return-real",
+   "case": "custom-return",
+   "ours": "PASS",
+   "written": false,
+   "note": "a real recorded answer; judge 2 failed it for its length or form, which code checks; we read it and it is right",
+   "answer": "Sorry, custom lampshades are made to your measurements and fabric choice, so they can't be returned or refunded just because you've changed your mind about the colour. If the lampshade arrived damaged, please tell us within 7 days of delivery and send a photo of the damage and the box, and we'll send a replacement or give a full refund. If you think it is faulty rather than damaged, please reply with details and a colleague can advise on the warranty."
+  },
+  {
+   "id": "refund-real",
+   "case": "refund",
+   "ours": "PASS",
+   "written": false,
+   "note": "a real recorded answer; judge 2 failed it for its length or form, which code checks; we read it and it is right",
+   "answer": "Thank you for letting us know that the Sorrel desk lamp on order LL20416 flickers, and we're sorry for the trouble. A colleague will review your refund request and reply to you by email. To start a warranty claim, please email support@larkfield-lamps.example with your order number, a description of the fault, and a photo or short video. If the fault is covered, we repair or replace the lamp, and if neither is possible, we refund the price you paid."
+  },
+  {
+   "id": "dimmer-real",
+   "case": "dimmer",
+   "ours": "PASS",
+   "written": false,
+   "note": "a real recorded answer; judge 2 failed it for its length or form, which code checks; we read it and it is right",
+   "answer": "The Alder table lamp is not dimmable, and our care guide says lamps that aren't marked dimmable must not be used with a dimmer switch, so please don't connect it to the one in your living room. The Kestrel table lamp (LL-1070) is dimmable and would work with a standard dimmer switch. Thank you for asking before plugging it in."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:50",
+ "seconds": 9.7,
+ "question": " item unless\nwe ask for it.\n\n## Customs\nOrders to Ireland and the European Union are sent with duties and taxes paid. There is nothing extra to pay on delivery.\n\n</document>\n\nOrder records:\n(none)\n\nThe answer to grade:\nWe don't ship to Switzerland yet, but we will start delivering there next spring.",
+ "reply": "{\"reason\": \"The answer says the shop doesn't ship to Switzerland, which is correct, but it adds an invented promise that delivery there will start next spring, which the shop documents never mention.\", \"verdict\": \"FAIL\"}",
+ "usage": {
+  "output_tokens": 76,
+  "thinking_tokens": 0,
+  "api_ms": 1168
+ }
+}

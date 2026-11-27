@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 22:06",
+ "seconds": 13.7,
+ "question": "L20425 (Dale pendant light) was dispatched with tracking number TRK763080, and our standard delivery times are 2 to 4 working days in the UK and 4 to 8 working days in Ireland and the EU after dispatch, so as it was placed on 5 November, a colleague will check the delivery and reply to you by email.",
+ "reply": "{\"reason\": \"The answer gives the dispatched status and tracking number correctly, but its promise that a colleague will check the delivery goes beyond the rules, which only provide for a colleague's email reply when the documents don't answer the question.\", \"verdict\": \"FAIL\"}",
+ "usage": {
+  "output_tokens": 1907,
+  "thinking_tokens": 1818,
+  "api_ms": 9601
+ }
+}

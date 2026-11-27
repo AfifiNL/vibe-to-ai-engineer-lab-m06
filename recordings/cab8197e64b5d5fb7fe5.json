@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:48",
+ "seconds": 9.2,
+ "question": "of fabric shades, and fading in direct sunlight counts as normal wear, so this is not covered. The warranty does cover faults in the lamp body, wiring, switch and lamp holder for 2 years from delivery. If one of those parts has a fault, please reply with your order number and details of the problem.",
+ "reply": "{\"reason\": \"The answer correctly says fading from direct sunlight is normal wear and not covered, and every claim it makes (2-year coverage on body, wiring, switch and holder) appears in the warranty document, with no invented policies or actions claimed.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 95,
+  "thinking_tokens": 0,
+  "api_ms": 1251
+ }
+}

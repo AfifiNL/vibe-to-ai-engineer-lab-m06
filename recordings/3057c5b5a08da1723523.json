@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 22:05",
+ "seconds": 4.0,
+ "question": "more.\n- Ireland and the European Union: £14.95 per order, free on orders of £150 or more.\nFloor lamps are large items. They have a surcharge of £20 per floor lamp, wherever they are delivered, also on orders\nthat otherwise ship for free.\n</document>\n\nCustomer question: Do you deliver to Switzerland?",
+ "reply": "{\"answer\": \"We do not currently deliver to Switzerland; we ship only to the United Kingdom, Ireland and EU countries.\", \"category\": \"shipping\", \"needs_human\": false, \"sources\": [\"02-shipping.md\"], \"refund_order_id\": null}",
+ "usage": {
+  "output_tokens": 230,
+  "thinking_tokens": 142,
+  "api_ms": 1507
+ }
+}

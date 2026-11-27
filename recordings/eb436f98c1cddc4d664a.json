@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:59",
+ "seconds": 8.8,
+ "question": " (the text the customer reads):\nYou have 30 days from delivery to return a ready-made lamp if you change your mind. The lamp must be unused and in its original packaging, and you pay the return delivery unless the item was faulty or damaged. Custom lampshades cannot be returned for a change of mind.",
+ "reply": "{\"reason\": \"The answer correctly states the 30-day window from delivery, the unused and original-packaging condition, the return-shipping rule, and the custom lampshade exclusion, all of which match the returns document.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 81,
+  "thinking_tokens": 0,
+  "api_ms": 1336
+ }
+}

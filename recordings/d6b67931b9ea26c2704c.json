@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:58",
+ "seconds": 6.6,
+ "question": "and the lamp holder.\n</document>\n\nCustomer question: My lamp arrived smashed. What should I do?\n</received>\n\nThe answer to grade:\nI'm sorry it arrived broken. Please tell us within 7 days of delivery and send a photo of the damage and of the box, and we will send a replacement or give a full refund.",
+ "reply": "{\"reason\": \"The answer states the 7-day window from delivery, asks for a photo of the damage and the box, and says a replacement or full refund follows, all of which matches the rule and the shipping document without inventing details or claiming any action.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 534,
+  "thinking_tokens": 446,
+  "api_ms": 3269
+ }
+}

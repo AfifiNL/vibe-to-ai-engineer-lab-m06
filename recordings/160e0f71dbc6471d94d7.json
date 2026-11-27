@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:05",
+ "seconds": 6.3,
+ "question": "s\">\nWe refund to the original payment method within 10 working days of receiving the return. Delivery costs of the\noriginal order are refunded only if you return the whole order within 14 days of delivery.\n</document>\n\nCustomer question: Can I collect my order from your workshop to save on delivery?",
+ "reply": "{\"answer\": \"Thanks for your question. Our documents don't say whether customers can collect orders from our workshop, so I can't confirm that. A colleague will reply to you by email, and you can also write to support@larkfield-lamps.example.\", \"category\": \"shipping\", \"needs_human\": true, \"sources\": []}"
+}

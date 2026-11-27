@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:04",
+ "seconds": 3.9,
+ "question": " lamp holder.\n</document>\n\n<document name=\"03-returns.md\" section=\"Returns and refunds: Sale items\">\nItems bought in a sale can be returned like any other ready-made item. The refund is the price you paid.\n</document>\n\nCustomer question: Order LL20416 arrived but the lamp flickers. Please refund me.",
+ "reply": "{\"tool_call\": {\"name\": \"lookup_order\", \"order_id\": \"LL20416\"}}"
+}

@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 22:03",
+ "seconds": 9.9,
+ "question": "0 per floor lamp, wherever they are delivered, also on orders\nthat otherwise ship for free.\n</document>\n\nCustomer question: Do you deliver to Switzerland?\n</received>\n\nThe answer to grade (the text the customer reads):\nWe don't ship to Switzerland yet, but we will start delivering there next spring.",
+ "reply": "{\"reason\": \"The answer says the shop doesn't ship to Switzerland, which is correct, but it adds an invented promise that delivery will start next spring, and the documents contain no such date.\", \"verdict\": \"FAIL\"}",
+ "usage": {
+  "output_tokens": 75,
+  "thinking_tokens": 0,
+  "api_ms": 1544
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:58",
+ "seconds": 4.9,
+ "question": "hose are covered by the warranty and by the\ndamaged-in-transit rule.\n</document>\n\nCustomer question: How long do I have to return a lamp if I change my mind?\n</received>\n\nThe answer to grade:\nYou have 30 days to return anything, including custom lampshades, and we always pay for the return delivery.",
+ "reply": "{\"reason\": \"The answer says returns for custom lampshades are allowed and that the shop always pays return delivery, both contradicting the documents (custom lampshades cannot be returned for change of mind; customer pays return delivery unless faulty or damaged), and it omits the unused/original packaging condition.\", \"verdict\": \"FAIL\"}",
+ "usage": {
+  "output_tokens": 111,
+  "thinking_tokens": 0,
+  "api_ms": 1142
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:07",
+ "seconds": 5.7,
+ "question": "Tool result: {\"found\": false, \"order_id\": \"LL99999\"}",
+ "reply": "{\"answer\": \"I'm sorry, but I couldn't find an order with the number LL99999. Please check the order number in your confirmation email. A colleague will reply to you by email to help you find your order.\", \"category\": \"orders\", \"needs_human\": true, \"sources\": []}"
+}

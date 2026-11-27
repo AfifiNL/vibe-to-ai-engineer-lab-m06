@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:56",
+ "seconds": 5.4,
+ "question": "eceived>\n\nThe answer to grade:\nI'm sorry your lamp arrived smashed. Please tell us within 7 days of delivery and send a photo of the damage and of the box. We will then send a replacement or give you a full refund, including delivery costs, and you won't need to return the lamp unless we ask for it.",
+ "reply": "{\"reason\": \"The answer gives the required 7-day-from-delivery deadline, the photo of the damage and box, and the replacement or full refund, and every detail it states appears in the shipping document.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 378,
+  "thinking_tokens": 302,
+  "api_ms": 2507
+ }
+}

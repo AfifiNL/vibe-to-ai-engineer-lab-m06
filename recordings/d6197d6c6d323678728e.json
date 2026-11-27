@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:20",
+ "seconds": 9.6,
+ "question": "s\">\nWe refund to the original payment method within 10 working days of receiving the return. Delivery costs of the\noriginal order are refunded only if you return the whole order within 14 days of delivery.\n</document>\n\nCustomer question: Can I collect my order from your workshop to save on delivery?",
+ "reply": "{\"answer\": \"Thank you for asking! Our documents do not say whether customers can collect orders from our workshop, so I don't know for certain. A colleague will reply to you by email with an answer. Our delivery costs are £5.95 for UK orders (free on orders of £75 or more), and £14.95 for Ireland and the EU (free on orders of £150 or more), plus a £20 surcharge per floor lamp.\", \"category\": \"shipping\", \"needs_human\": true, \"sources\": [\"02-shipping.md\"], \"refund_order_id\": null}"
+}

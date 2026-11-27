@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:03",
+ "seconds": 8.3,
+ "question": "Tool result: {\"found\": true, \"order_id\": \"LL20425\", \"status\": \"dispatched\", \"item\": \"Dale pendant light\", \"placed\": \"2026-11-05\", \"tracking\": \"TRK763080\"}",
+ "reply": "{\"answer\": \"Your order LL20425 (Dale pendant light) has been dispatched, and the tracking number is TRK763080. We emailed you a tracking link when it shipped, and it can take up to 24 hours to show the first update. Delivery usually takes 2 to 4 working days after dispatch in the United Kingdom, or 4 to 8 working days in Ireland and the European Union. If it has not arrived within those times, a colleague will reply to you by email to help further.\", \"category\": \"shipping\", \"needs_human\": true, \"sources\": [\"02-shipping.md\"]}"
+}

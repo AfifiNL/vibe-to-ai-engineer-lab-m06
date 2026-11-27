@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:15",
+ "seconds": 13.4,
+ "question": "Tool result: {\"found\": true, \"order_id\": \"LL20473\", \"status\": \"cancelled\", \"item\": \"Kestrel table lamp\", \"placed\": \"2026-11-03\", \"tracking\": null}",
+ "reply": "{\"tool_call\": {\"name\": \"lookup_order\", \"order_id\": \"LL20440\"}}"
+}

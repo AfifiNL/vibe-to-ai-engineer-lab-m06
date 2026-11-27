@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:16",
+ "seconds": 10.5,
+ "question": " the damage and of the box. We will\nsend a replacement or give a full refund, including delivery costs. You do not need to return the damaged item unless\nwe ask for it.\n</document>\n\nCustomer question: My custom lampshade arrived last week and I don't like the colour. Can I send it back for a refund?",
+ "reply": "{\"answer\": \"Custom lampshades are made to your measurements and fabric choice, so they can't be returned just because you changed your mind about the colour. If the lampshade is faulty or was damaged in transit, it is covered by our warranty and damaged-in-transit rule instead, so please tell us within 7 days of delivery with a photo of the damage and the box. A colleague will reply by email to confirm the next steps.\", \"category\": \"returns\", \"needs_human\": true, \"sources\": [\"03-returns.md\", \"02-shipping.md\"]}"
+}

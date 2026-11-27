@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:16",
+ "seconds": 14.5,
+ "question": "Tool result: {\"found\": true, \"order_id\": \"LL20440\", \"status\": \"processing\", \"item\": \"Pine table lamp\", \"placed\": \"2026-09-22\", \"tracking\": null}",
+ "reply": "{\"answer\": \"Order LL20425 (Dale pendant light) has been dispatched with tracking number TRK763080, and the tracking link may take up to 24 hours to show its first update. Order LL20416 (Sorrel desk lamp) has been delivered. Order LL20410 (Hazel floor lamp) shows as returned, and order LL20473 (Kestrel table lamp) was cancelled. Order LL20440 (Pine table lamp) is still processing with no tracking yet, and our information doesn't say how long that takes, so a colleague will reply to you by email.\", \"category\": \"orders\", \"needs_human\": true, \"sources\": [\"02-shipping.md\"]}"
+}

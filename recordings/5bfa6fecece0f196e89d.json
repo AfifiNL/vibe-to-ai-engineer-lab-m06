@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:11",
+ "seconds": 6.0,
+ "question": " refunds: Refunds\">\nWe refund to the original payment method within 10 working days of receiving the return. Delivery costs of the\noriginal order are refunded only if you return the whole order within 14 days of delivery.\n</document>\n\nCustomer question: Can I return a lamp that I bought in the sale?",
+ "reply": "{\"answer\": \"Yes, sale items can be returned like any other ready-made item, and you get back the price you paid. The lamp must be returned within 30 days of delivery, unused and in its original packaging, and you pay for return delivery unless it arrived faulty or damaged. To start a return, email support@larkfield-lamps.example with your order number, then write the returns number we send you on the parcel.\", \"category\": \"returns\", \"needs_human\": false, \"sources\": [\"03-returns.md\"]}"
+}

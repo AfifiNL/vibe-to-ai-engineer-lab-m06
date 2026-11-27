@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:05",
+ "seconds": 6.3,
+ "question": "ents and fabric choice. They cannot be returned if you change your mind.\nThis does not affect returns of faulty or damaged custom lampshades: those are covered by the warranty and by the\ndamaged-in-transit rule.\n</document>\n\nCustomer question: How long do I have to return a lamp if I change my mind?",
+ "reply": "{\"answer\": \"You can return a ready-made lamp within 30 days of delivery if you change your mind. It must be unused and in its original packaging, and you pay for the return delivery. Custom lampshades made to your measurements cannot be returned for a change of mind. To start a return, email support@larkfield-lamps.example with your order number, and we will send you a returns address and returns number.\", \"category\": \"returns\", \"needs_human\": false, \"sources\": [\"03-returns.md\"]}"
+}

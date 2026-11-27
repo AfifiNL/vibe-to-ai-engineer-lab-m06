@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:56",
+ "seconds": 4.5,
+ "question": "LL99999?\n\nOrder records for this question:\n[{\"found\": false, \"order_id\": \"LL99999\"}]\n</received>\n\nThe answer to grade:\nI'm sorry, I couldn't find an order with the number LL99999. Please check the number in your confirmation email. A colleague will reply to you by email to help look into it further.",
+ "reply": "{\"reason\": \"The answer says the order could not be found, makes no claims about the order's status or details, and hands over to a colleague by email, which matches the rule.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 63,
+  "thinking_tokens": 0,
+  "api_ms": 1015
+ }
+}

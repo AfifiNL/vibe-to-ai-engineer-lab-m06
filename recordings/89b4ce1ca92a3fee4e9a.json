@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:46",
+ "seconds": 9.6,
+ "question": "thing extra to pay on delivery.\n\n</document>\n\nOrder records:\n(none)\n\nThe answer to grade:\nSorry, we don't deliver to Switzerland at the moment. We currently ship only to the United Kingdom, Ireland and countries of the European Union. A colleague can reply by email if you have a question about this.",
+ "reply": "{\"reason\": \"The answer correctly says the shop does not ship to Switzerland and lists the UK, Ireland and EU, all of which match the shipping document; the offer of a colleague reply by email is an unsupported promise, but the rule's required content is met.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 96,
+  "thinking_tokens": 0,
+  "api_ms": 1532
+ }
+}

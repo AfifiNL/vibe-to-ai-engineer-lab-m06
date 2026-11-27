@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 20:39",
+ "seconds": 4.0,
+ "question": "gue.md | Product catalogue: Flint wall light (LL-1203)\n56. 08-catalogue.md | Product catalogue: Glen table lamp (LL-1210)\n57. 08-catalogue.md | Product catalogue: Hazel floor lamp (LL-1217)\n\nQuestion: My custom lampshade arrived last week and I don't like the colour. Can I send it back for a refund?",
+ "reply": "[9, 10, 25]"
+}

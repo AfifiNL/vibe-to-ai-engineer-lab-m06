@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 22:01",
+ "seconds": 9.8,
+ "question": "s been dispatched, tracking number TRK763080. LL20416 (Sorrel desk lamp) has been delivered, tracking number TRK340922. LL20410 (Hazel floor lamp) shows as returned, tracking number TRK765353. I can only look up three orders per question, so a colleague will reply by email about LL20473 and LL20440.",
+ "reply": "{\"reason\": \"The answer reports only the three orders that were looked up, matches the order records exactly (status, item, tracking numbers), and says a colleague will reply about the other two, which is what the rule requires.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 79,
+  "thinking_tokens": 0,
+  "api_ms": 1406
+ }
+}

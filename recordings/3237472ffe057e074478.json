@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 22:05",
+ "seconds": 4.3,
+ "question": "er they are delivered, also on orders\nthat otherwise ship for free.\n</document>\n\nCustomer question: Do you deliver to Switzerland?\n</received>\n\nThe answer to grade (the text the customer reads):\nWe do not currently deliver to Switzerland; we ship only to the United Kingdom, Ireland and EU countries.",
+ "reply": "{\"reason\": \"The answer correctly says the shop does not deliver to Switzerland and lists only the UK, Ireland and EU as shipping destinations, all grounded in the shipping document.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 75,
+  "thinking_tokens": 0,
+  "api_ms": 978
+ }
+}

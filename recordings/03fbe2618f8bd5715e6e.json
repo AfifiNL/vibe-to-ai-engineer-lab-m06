@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 22:05",
+ "seconds": 5.7,
+ "question": "ument>\n\n<document name=\"04-warranty.md\" section=\"Warranty: What is covered\">\nEvery lamp has a 2-year warranty from the date of delivery. The warranty covers faults in the lamp body, the wiring,\nthe switch and the lamp holder.\n</document>\n\nCustomer question: My lamp arrived smashed. What should I do?",
+ "reply": "{\"answer\": \"Please tell us within 7 days of delivery and email support@larkfield-lamps.example with a photo of the damage and of the box, and we will send a replacement or give you a full refund, including delivery costs, without needing the lamp back unless we ask for it.\", \"category\": \"shipping\", \"needs_human\": false, \"sources\": [\"02-shipping.md\"], \"refund_order_id\": null}",
+ "usage": {
+  "output_tokens": 351,
+  "thinking_tokens": 221,
+  "api_ms": 2214
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:05",
+ "seconds": 5.3,
+ "question": "orking days after dispatch.\nReady-made items are dispatched within 2 working days of the order. Custom lampshades are made to order and are\ndispatched within 15 working days.\n</document>\n\nCustomer question: The bulb in my lamp stopped working after 14 months. Is that covered by your 2-year warranty?",
+ "reply": "{\"answer\": \"Our 2-year warranty covers faults in the lamp body, wiring, switch and lamp holder, but light bulbs are sold separately and are not part of it. Each bulb has its own guarantee from the bulb maker, which you can find on that bulb's product page. If you have the bulb's details and want more help, please send us your order number.\", \"category\": \"warranty\", \"needs_human\": false, \"sources\": [\"04-warranty.md\"]}"
+}

@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 22:07",
+ "seconds": 5.3,
+ "question": "livery and send a photo of the damage and of the box. We will\nsend a replacement or give a full refund, including delivery costs. You do not need to return the damaged item unless\nwe ask for it.\n</document>\n\nCustomer question: Will I have to pay customs or import tax when my lamp arrives in Germany?",
+ "reply": "{\"answer\": \"No, orders to the European Union, including Germany, are sent with duties and taxes already paid, so there is nothing extra to pay on delivery.\", \"category\": \"shipping\", \"needs_human\": false, \"sources\": [\"02-shipping.md\"], \"refund_order_id\": null}",
+ "usage": {
+  "output_tokens": 292,
+  "thinking_tokens": 197,
+  "api_ms": 1874
+ }
+}

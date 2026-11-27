@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:42",
+ "seconds": 3.8,
+ "question": "06-custom-shades.md | Custom lampshades: Fabric samples\n25. 07-faq.md | Frequently asked questions\nC. 08-catalogue.md | Product catalogue: one card per lamp (found by keyword search)\n\nQuestion: I want to send back my whole order, it was delivered 10 days ago. Do I get the delivery cost back as well?",
+ "reply": "[9, 2, 3]",
+ "usage": {
+  "output_tokens": 11,
+  "thinking_tokens": 0,
+  "api_ms": 866
+ }
+}

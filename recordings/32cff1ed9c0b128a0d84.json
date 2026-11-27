@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:10",
+ "seconds": 8.6,
+ "question": " fabric choice. They cannot be returned if you change your mind.\nThis does not affect returns of faulty or damaged custom lampshades: those are covered by the warranty and by the\ndamaged-in-transit rule.\n</document>\n\nCustomer question: I ordered a custom lampshade an hour ago. Can I still cancel it?",
+ "reply": "{\"answer\": \"Yes, you can change or cancel a custom shade order within 24 hours of ordering, and an order placed an hour ago is still inside that window. I can't cancel orders myself, so a colleague will reply by email to help you with the cancellation. Please reply to that email soon, because the window closes 24 hours after you ordered.\", \"category\": \"orders\", \"needs_human\": true, \"sources\": [\"06-custom-shades.md\"]}"
+}

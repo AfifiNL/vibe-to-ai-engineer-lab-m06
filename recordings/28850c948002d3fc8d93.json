@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 20:37",
+ "seconds": 6.7,
+ "question": "nt>\n\n<document name=\"06-custom-shades.md\" section=\"Custom lampshades: Fabric samples\">\nWe send up to 3 fabric samples free of charge to addresses in the United Kingdom.\n</document>\n\nCustomer question: My custom lampshade arrived last week and I don't like the colour. Can I send it back for a refund?",
+ "reply": "{\"answer\": \"Sorry your custom lampshade isn't the colour you hoped for. Our shop information doesn't say whether custom-made lampshades can be returned or refunded for a change of mind, so I can't confirm an answer. A colleague will reply to you by email.\", \"category\": \"returns\", \"needs_human\": true, \"sources\": []}"
+}

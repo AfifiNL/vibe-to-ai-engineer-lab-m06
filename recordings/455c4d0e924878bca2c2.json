@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 20:36",
+ "seconds": 5.4,
+ "question": " with a USB charging port in the base and with a braided cable. It takes one E27 bulb of up to 40 watts. The cable is 1.8 metres long. Delivered in two boxes; the stand screws into the base. Bright enough for a work desk.\n</document>\n\nCustomer question: Can I return a lamp that I bought in the sale?",
+ "reply": "{\"answer\": \"Yes, sale items can be returned like any other ready-made item, within 30 days of delivery. The lamp must be unused and in its original packaging, and you pay the return delivery unless the lamp is faulty or damaged. The refund is the price you paid. To start a return, email support@larkfield-lamps.example with your order number and we will send you a returns address and number.\", \"category\": \"returns\", \"needs_human\": false, \"sources\": [\"03-returns.md\"]}"
+}

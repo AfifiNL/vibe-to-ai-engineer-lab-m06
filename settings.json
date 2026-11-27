@@ -1,0 +1,6 @@
+{
+ "provider": "replay",
+ "model": "claude-haiku-5-5",
+ "max_tokens": 600,
+ "record": false
+}

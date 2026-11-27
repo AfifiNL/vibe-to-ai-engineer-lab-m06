@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 20:39",
+ "seconds": 5.7,
+ "question": "catalogue.md | Product catalogue: Flint wall light (LL-1203)\n56. 08-catalogue.md | Product catalogue: Glen table lamp (LL-1210)\n57. 08-catalogue.md | Product catalogue: Hazel floor lamp (LL-1217)\n\nQuestion: The bulb in my lamp stopped working after 14 months. Is that covered by your 2-year warranty?",
+ "reply": "[15, 13, 12]"
+}

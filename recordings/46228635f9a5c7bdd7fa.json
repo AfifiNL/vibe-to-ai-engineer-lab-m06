@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:03",
+ "seconds": 4.0,
+ "question": "rs, we have usually cut the\nfabric, and the order can no longer be changed or cancelled.\n</document>\n\n<document name=\"06-custom-shades.md\" section=\"Custom lampshades: Timing\">\nCustom shades are dispatched within 15 working days of the order.\n</document>\n\nCustomer question: Where is my order LL99999?",
+ "reply": "{\"tool_call\": {\"name\": \"lookup_order\", \"order_id\": \"LL99999\"}}"
+}

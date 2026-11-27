@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:03",
+ "seconds": 3.5,
+ "question": "Tool result: {\"found\": false, \"order_id\": \"LL99999\"}",
+ "reply": "{\"tool_call\": {\"name\": \"lookup_order\", \"order_id\": \"LL99999\"}}"
+}

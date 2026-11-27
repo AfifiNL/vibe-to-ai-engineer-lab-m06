@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:45",
+ "seconds": 9.8,
+ "question": "lamp body, wiring, switch and lamp holder for 2 years from delivery, but light bulbs are sold separately and are not covered by it. Each bulb has its own guarantee from the bulb maker, which is listed on that bulb's product page. A colleague can look at your case by email if you'd like further help.",
+ "reply": "{\"reason\": \"The answer correctly says the bulb is not covered by the lamp warranty, since bulbs are sold separately with the bulb maker's own guarantee, and every detail it states appears in the warranty document.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 83,
+  "thinking_tokens": 0,
+  "api_ms": 1782
+ }
+}

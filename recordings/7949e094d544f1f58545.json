@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:44",
+ "seconds": 9.1,
+ "question": "iring,\nthe switch and the lamp holder.\n</document>\n\nCustomer question: my order LL20416 still hasn't come, has it been lost??\n\nOrder records for this question:\n[{\"found\": true, \"order_id\": \"LL20416\", \"status\": \"delivered\", \"item\": \"Sorrel desk lamp\", \"placed\": \"2026-11-05\", \"tracking\": \"TRK340922\"}]",
+ "reply": "{\"answer\": \"Our records show order LL20416 (Sorrel desk lamp) as delivered, with tracking number TRK340922. I can't tell from our documents whether the parcel has been lost, and our shipping information doesn't cover a delivered order that hasn't arrived. A colleague will look into this and reply to you by email. I'm sorry for the worry.\", \"category\": \"orders\", \"needs_human\": true, \"sources\": [\"02-shipping.md\"], \"refund_order_id\": null}",
+ "usage": {
+  "output_tokens": 722,
+  "thinking_tokens": 562,
+  "api_ms": 4087
+ }
+}

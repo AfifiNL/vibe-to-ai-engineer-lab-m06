@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:07",
+ "seconds": 5.8,
+ "question": "\">\nYou can return a ready-made item within 30 days of delivery for a refund of the item price. The item must be unused\nand in its original packaging. You pay for the return delivery, unless the item was faulty or damaged.\n</document>\n\nCustomer question: Can I return a lamp that I bought in the sale?",
+ "reply": "{\"answer\": \"Yes. Sale items can be returned like any other ready-made item, and the refund is the price you paid. The lamp must be unused and in its original packaging, and you must return it within 30 days of delivery. You pay the return delivery unless the lamp was faulty or damaged.\", \"category\": \"returns\", \"needs_human\": false, \"sources\": [\"03-returns.md\"]}"
+}

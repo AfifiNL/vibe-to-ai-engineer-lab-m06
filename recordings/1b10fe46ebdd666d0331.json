@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 20:37",
+ "seconds": 4.0,
+ "question": "Here are the parts of our shop documents that match the question:\n\n(no matching documents)\n\nCustomer question: Do you deliver to Switzerland?",
+ "reply": "{\"answer\": \"I'm sorry, I don't have information about deliveries to Switzerland in our shop documents. A colleague will reply to you by email with the answer.\", \"category\": \"shipping\", \"needs_human\": true, \"sources\": []}"
+}

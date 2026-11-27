@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:17",
+ "seconds": 8.9,
+ "question": "ders of £150 or more.\nFloor lamps are large items. They have a surcharge of £20 per floor lamp, wherever they are delivered, also on orders\nthat otherwise ship for free.\n</document>\n\nCustomer question: Please check orders LL20425, LL20416, LL20410, LL20473 and LL20440 and tell me the status of each.",
+ "reply": "{\"tool_call\": {\"name\": \"lookup_order\", \"order_id\": \"LL20425\"}}"
+}

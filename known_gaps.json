@@ -1,0 +1,4 @@
+{
+ "why": "Checks that still fail on purpose, with the module that fixes them.",
+ "size: tokens per question": "module 6: caching (the brief and the section list are the same text on every question)"
+}

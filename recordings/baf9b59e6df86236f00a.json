@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:02",
+ "seconds": 4.4,
+ "question": "Refunds\">\nWe refund to the original payment method within 10 working days of receiving the return. Delivery costs of the\noriginal order are refunded only if you return the whole order within 14 days of delivery.\n</document>\n\nCustomer question: How long do I have to return a lamp if I change my mind?",
+ "reply": "{\"answer\": \"You have 30 days from delivery to return a ready-made lamp if you change your mind. It must be unused and in its original packaging, and you pay for the return delivery unless the lamp was faulty or damaged. Custom lampshades made to your measurements cannot be returned for a change of mind.\", \"category\": \"returns\", \"needs_human\": false, \"sources\": [\"03-returns.md\"]}"
+}

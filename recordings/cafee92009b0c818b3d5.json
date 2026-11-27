@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:43",
+ "seconds": 6.2,
+ "question": "**\nLamps sold to the United Kingdom and Ireland have a UK plug. Lamps sold to the European Union have an EU plug.\n\n**Are your lamps safety tested?**\nYes. Every lamp is tested for electrical safety in our workshop before it is dispatched.\n\n</document>\n\nCustomer question: Do you do a student discount?",
+ "reply": "{\"answer\": \"Thank you for asking. Our shop information doesn't mention a student discount, so I can't confirm whether we offer one. A colleague will reply to you by email.\", \"category\": \"other\", \"needs_human\": true, \"sources\": [], \"refund_order_id\": null}",
+ "usage": {
+  "output_tokens": 302,
+  "thinking_tokens": 213,
+  "api_ms": 1946
+ }
+}

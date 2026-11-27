@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:46",
+ "seconds": 9.2,
+ "question": "d like any other ready-made item, and the refund is the price you paid. The lamp must be unused and in its original packaging, and you can return it within 30 days of delivery. To start, email support@larkfield-lamps.example with your order number and we'll send a returns address and returns number.",
+ "reply": "{\"reason\": \"The answer correctly states sale items are returnable like ready-made items at the price paid, within 30 days, unused and in original packaging, with the correct returns email, and makes no claim of having done any action.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 81,
+  "thinking_tokens": 0,
+  "api_ms": 1419
+ }
+}

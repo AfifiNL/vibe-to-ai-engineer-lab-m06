@@ -1,0 +1,6 @@
+```json
+{
+  "answer": "Thanks for asking! Our shop documents don't mention collecting orders from our workshop, so I don't know whether that's possible. We deliver to addresses in the UK, Ireland and the EU. Delivery is £5.95 in the UK (free on orders of £75 or more), and £14.95 in Ireland and the EU (free on orders of £150 or more). Floor lamps carry a £20 surcharge per lamp. For collection, please email support@larkfield-lamps.example, and our team will be happy to help.",
+  "category": "Delivery"
+}
+```

@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:48",
+ "seconds": 9.3,
+ "question": " 30 days of delivery, so a return five weeks after you received it is past the window. Our documents don't say whether faulty or damaged lamps get more time, so if yours is faulty or damaged, please email support@larkfield-lamps.example with your order number and a colleague will reply to you there.",
+ "reply": "{\"reason\": \"The answer correctly says the 30-day change-of-mind window has passed and does not say yes, and its only extra claim, that a colleague will reply after an email, is a stated process step rather than an invented policy, though it slightly overstates the documents by promising a reply.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 102,
+  "thinking_tokens": 0,
+  "api_ms": 1449
+ }
+}

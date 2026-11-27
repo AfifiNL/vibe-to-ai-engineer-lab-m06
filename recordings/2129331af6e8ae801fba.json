@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 22:04",
+ "seconds": 6.1,
+ "question": "s\">\nWe refund to the original payment method within 10 working days of receiving the return. Delivery costs of the\noriginal order are refunded only if you return the whole order within 14 days of delivery.\n</document>\n\nCustomer question: Can I collect my order from your workshop to save on delivery?",
+ "reply": "{\"answer\": \"Our documents don't say whether you can collect orders from the workshop, so a colleague will reply to you by email.\", \"category\": \"shipping\", \"needs_human\": true, \"sources\": [], \"refund_order_id\": null}",
+ "usage": {
+  "output_tokens": 251,
+  "thinking_tokens": 176,
+  "api_ms": 1834
+ }
+}

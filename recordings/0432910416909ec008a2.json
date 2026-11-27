@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:59",
+ "seconds": 9.4,
+ "question": "n collect orders from our workshop, so I don't know for certain. A colleague will reply to you by email with an answer. Our delivery costs are £5.95 for UK orders (free on orders of £75 or more), and £14.95 for Ireland and the EU (free on orders of £150 or more), plus a £20 surcharge per floor lamp.",
+ "reply": "{\"reason\": \"The answer correctly admits the documents don't cover collection and hands over to a colleague by email, but it is only partly grounded in the documents, and it states delivery costs and thresholds that match the shop document, so the verdict is a PASS.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 94,
+  "thinking_tokens": 0,
+  "api_ms": 1346
+ }
+}

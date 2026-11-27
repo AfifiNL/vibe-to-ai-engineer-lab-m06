@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:18",
+ "seconds": 8.7,
+ "question": "Tool result: {\"found\": true, \"order_id\": \"LL20425\", \"status\": \"dispatched\", \"item\": \"Dale pendant light\", \"placed\": \"2026-11-05\", \"tracking\": \"TRK763080\"}",
+ "reply": "{\"tool_call\": {\"name\": \"lookup_order\", \"order_id\": \"LL20416\"}}"
+}

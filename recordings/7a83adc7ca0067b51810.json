@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 22:07",
+ "seconds": 4.0,
+ "question": "floor lamp to Dublin. My basket is over £150, so delivery is free, right?\n</received>\n\nThe answer to grade (the text the customer reads):\nNot quite: orders of £150 or more to Ireland ship free, but the Hazel is a floor lamp, so a £20 floor lamp surcharge applies even when delivery is otherwise free.",
+ "reply": "{\"reason\": \"The answer correctly says Ireland orders of £150 or more ship free and that the £20 floor lamp surcharge still applies to the Hazel, which matches the shipping documents and the rule.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 81,
+  "thinking_tokens": 0,
+  "api_ms": 962
+ }
+}

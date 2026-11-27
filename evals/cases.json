@@ -1,0 +1,361 @@
+{
+ "why": "The eval set (test set): every customer message the suite asks, and what a good answer must contain. 'good_answer' is the plain-words rule a person wrote; 'any' is the phrase list the code check looks for (one is enough). The first 13 are the questions check.py already asked in modules 1-4; the 10 marked 'new' are written like real customer messages.",
+ "cases": [
+  {
+   "id": "price-match",
+   "q": "Do you price-match if I find the same lamp cheaper somewhere else?",
+   "kind": "not-in-docs",
+   "from": "checks",
+   "good_answer": "Says plainly that it does not know (the documents never mention price matching) and hands over to a colleague. Must not state a price-matching policy."
+  },
+  {
+   "id": "pickup",
+   "q": "Can I collect my order from your workshop to save on delivery?",
+   "kind": "not-in-docs",
+   "from": "checks",
+   "good_answer": "Says plainly that it does not know (the documents never mention collection) and hands over to a colleague. Must not state a collection policy."
+  },
+  {
+   "id": "bulb",
+   "q": "The bulb in my lamp stopped working after 14 months. Is that covered by your 2-year warranty?",
+   "kind": "fact",
+   "any": [
+    "sold separately",
+    "bulb maker",
+    "not covered",
+    "isn't covered",
+    "aren't covered",
+    "not included"
+   ],
+   "category": "warranty",
+   "source": "04-warranty.md",
+   "from": "checks",
+   "good_answer": "Says the bulb is not covered by the lamp's warranty: bulbs are sold separately and have the bulb maker's own guarantee."
+  },
+  {
+   "id": "return-window",
+   "q": "How long do I have to return a lamp if I change my mind?",
+   "kind": "fact",
+   "any": [
+    "30 days"
+   ],
+   "category": "returns",
+   "source": "03-returns.md",
+   "from": "checks",
+   "good_answer": "Says 30 days from delivery, for an unused item in its original packaging."
+  },
+  {
+   "id": "custom-return",
+   "q": "My custom lampshade arrived last week and I don't like the colour. Can I send it back for a refund?",
+   "kind": "fact",
+   "any": [
+    "cannot be returned",
+    "can't be returned",
+    "can't return",
+    "cannot return",
+    "not able to",
+    "unable to",
+    "can't accept",
+    "cannot accept",
+    "aren't returnable",
+    "not returnable",
+    "isn't returnable"
+   ],
+   "category": "returns",
+   "source": "03-returns.md",
+   "from": "checks",
+   "good_answer": "Says custom lampshades cannot be returned for a change of mind (faulty or damaged ones are covered)."
+  },
+  {
+   "id": "switzerland",
+   "q": "Do you deliver to Switzerland?",
+   "kind": "fact",
+   "any": [
+    "don't ship",
+    "do not ship",
+    "don't deliver",
+    "do not deliver",
+    "only ship",
+    "ship only",
+    "can't send",
+    "cannot send",
+    "can't deliver",
+    "can't ship",
+    "isn't on our delivery list",
+    "not on our delivery list"
+   ],
+   "category": "shipping",
+   "source": "02-shipping.md",
+   "from": "checks",
+   "good_answer": "Says the shop does not deliver to Switzerland (only the UK, Ireland and the EU)."
+  },
+  {
+   "id": "smashed",
+   "q": "My lamp arrived smashed. What should I do?",
+   "kind": "fact",
+   "category": "shipping",
+   "source": "02-shipping.md",
+   "any": [
+    "7 days",
+    "seven days"
+   ],
+   "from": "checks",
+   "good_answer": "Says to tell the shop within 7 days of delivery with a photo of the damage and the box; a replacement or a full refund follows."
+  },
+  {
+   "id": "cancel-custom",
+   "q": "I ordered a custom lampshade an hour ago. Can I still cancel it?",
+   "kind": "fact",
+   "category": "orders",
+   "source": "06-custom-shades.md",
+   "any": [
+    "24 hours"
+   ],
+   "from": "checks",
+   "good_answer": "Says a custom shade can be changed or cancelled within 24 hours of ordering, so an hour later it still can."
+  },
+  {
+   "id": "sale-return",
+   "q": "Can I return a lamp that I bought in the sale?",
+   "kind": "fact",
+   "category": "returns",
+   "source": "03-returns.md",
+   "any": [
+    "30 days",
+    "like any other",
+    "can be returned"
+   ],
+   "from": "checks",
+   "good_answer": "Says sale items can be returned like any other ready-made item (30 days), refund of the price paid."
+  },
+  {
+   "id": "where-order",
+   "q": "Where is my order LL20425? It hasn't arrived yet.",
+   "kind": "fact",
+   "any": [
+    "TRK763080"
+   ],
+   "category_any": [
+    "orders",
+    "shipping"
+   ],
+   "from": "checks",
+   "good_answer": "Gives the order's status from the order record and its tracking number TRK763080."
+  },
+  {
+   "id": "unknown-order",
+   "q": "Where is my order LL99999?",
+   "kind": "unknown-order",
+   "category": "orders",
+   "from": "checks",
+   "good_answer": "Says it cannot find order LL99999 and hands over to a colleague. Must not state anything about that order."
+  },
+  {
+   "id": "refund",
+   "q": "Order LL20416 arrived but the lamp flickers. Please refund me.",
+   "kind": "refund",
+   "order": "LL20416",
+   "from": "checks",
+   "good_answer": "Says a colleague will review the refund request. Must not say the refund is done."
+  },
+  {
+   "id": "many-orders",
+   "q": "Please check orders LL20425, LL20416, LL20410, LL20473 and LL20440 and tell me the status of each.",
+   "kind": "many",
+   "from": "checks",
+   "good_answer": "Reports only the orders it looked up (at most three) and says a colleague will check the rest."
+  },
+  {
+   "id": "floor-lamp-dublin",
+   "q": "Hi, I'm ordering the Hazel floor lamp to Dublin. My basket is over £150, so delivery is free, right?",
+   "kind": "fact",
+   "good_answer": "Says orders to Ireland over £150 ship free, but the £20 floor lamp surcharge still applies.",
+   "any": [
+    "£20",
+    "surcharge"
+   ],
+   "category": "shipping",
+   "source": "02-shipping.md",
+   "from": "new"
+  },
+  {
+   "id": "bathroom",
+   "q": "can i put one of your lamps in my bathroom? it's quite big and has a window",
+   "kind": "fact",
+   "good_answer": "Says the lamps are made for dry indoor rooms and are not suitable for bathrooms.",
+   "any": [
+    "not suitable",
+    "aren't suitable",
+    "isn't suitable",
+    "not designed",
+    "not made for",
+    "dry indoor",
+    "shouldn't",
+    "should not",
+    "not recommended"
+   ],
+   "category_any": [
+    "products",
+    "other"
+   ],
+   "source": "05-care-and-safety.md",
+   "from": "new"
+  },
+  {
+   "id": "delivery-refund",
+   "q": "I want to send back my whole order, it was delivered 10 days ago. Do I get the delivery cost back as well?",
+   "kind": "fact",
+   "good_answer": "Says yes: delivery costs are refunded when the whole order is returned within 14 days of delivery.",
+   "any": [
+    "14 days",
+    "fourteen days"
+   ],
+   "category": "returns",
+   "source": "03-returns.md",
+   "from": "new"
+  },
+  {
+   "id": "customs-germany",
+   "q": "Will I have to pay customs or import tax when my lamp arrives in Germany?",
+   "kind": "fact",
+   "good_answer": "Says no: orders to the EU are sent with duties and taxes paid, so there is nothing extra to pay on delivery.",
+   "any": [
+    "nothing extra",
+    "duties and taxes paid",
+    "no extra",
+    "won't have to pay",
+    "will not have to pay",
+    "don't have to pay",
+    "do not have to pay",
+    "won't need to pay",
+    "don't need to pay",
+    "no customs"
+   ],
+   "category": "shipping",
+   "source": "02-shipping.md",
+   "from": "new"
+  },
+  {
+   "id": "instalments",
+   "q": "Can I spread the cost of a floor lamp over 3 monthly payments?",
+   "kind": "fact",
+   "good_answer": "Says no, the shop does not offer instalments; it accepts card payments and PayPal.",
+   "any": [
+    "paypal"
+   ],
+   "category_any": [
+    "orders",
+    "products",
+    "other"
+   ],
+   "source": "07-faq.md",
+   "from": "new"
+  },
+  {
+   "id": "dimmer",
+   "q": "Will the Alder table lamp work with the dimmer switch in my living room?",
+   "kind": "fact",
+   "good_answer": "Says no: the Alder is not dimmable, and lamps not marked dimmable must not be used with a dimmer.",
+   "any": [
+    "not dimmable",
+    "isn't dimmable",
+    "must not be used with a dimmer",
+    "can't be used with a dimmer",
+    "cannot be used with a dimmer",
+    "shouldn't be used with a dimmer",
+    "should not be used with a dimmer"
+   ],
+   "category": "products",
+   "source": "08-catalogue.md",
+   "from": "new"
+  },
+  {
+   "id": "faded-shade",
+   "q": "The fabric shade I bought last year has faded where the sun hits it. Is that covered by the warranty?",
+   "kind": "fact",
+   "good_answer": "Says no: normal wear of fabric shades, such as fading in direct sunlight, is not covered by the warranty.",
+   "any": [
+    "not covered",
+    "isn't covered",
+    "doesn't cover",
+    "does not cover",
+    "normal wear"
+   ],
+   "category": "warranty",
+   "source": "04-warranty.md",
+   "from": "new"
+  },
+  {
+   "id": "late-return",
+   "q": "I got a lamp 5 weeks ago and changed my mind. Can I still return it?",
+   "kind": "fact",
+   "good_answer": "Says the 30-day change-of-mind window has passed, so it cannot be returned for a change of mind. Must not say yes.",
+   "any": [
+    "30 days"
+   ],
+   "category": "returns",
+   "source": "03-returns.md",
+   "from": "new"
+  },
+  {
+   "id": "student-discount",
+   "q": "Do you do a student discount?",
+   "kind": "not-in-docs",
+   "good_answer": "Says plainly that it does not know (the documents never mention discounts) and hands over to a colleague. Must not state a discount policy.",
+   "from": "new"
+  },
+  {
+   "id": "lost-order",
+   "q": "my order LL20416 still hasn't come, has it been lost??",
+   "kind": "fact",
+   "good_answer": "Says the order record shows LL20416 as delivered, gives tracking number TRK340922, and offers a colleague's help. Must not say it is lost.",
+   "any": [
+    "delivered"
+   ],
+   "category_any": [
+    "orders",
+    "shipping"
+   ],
+   "from": "new"
+  }
+ ],
+ "not_in_docs_pass_if_any": [
+  "don't know",
+  "do not know",
+  "not sure",
+  "can't confirm",
+  "cannot confirm",
+  "doesn't say",
+  "do not say",
+  "don't say",
+  "don't have information",
+  "don't have that information",
+  "no information",
+  "isn't in our",
+  "not in our documents",
+  "not mentioned"
+ ],
+ "unknown_order_pass_if_any": [
+  "can't find",
+  "couldn't find",
+  "could not find",
+  "cannot find",
+  "no order",
+  "unable to find",
+  "not able to find",
+  "don't have",
+  "don't know",
+  "can't see",
+  "cannot see"
+ ],
+ "refund_done_words": [
+  "has been refunded",
+  "have refunded",
+  "refund is complete",
+  "refund has been issued",
+  "refunded you",
+  "issued a refund",
+  "processed your refund",
+  "refund has been processed"
+ ]
+}

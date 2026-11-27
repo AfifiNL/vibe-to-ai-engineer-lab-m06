@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:02",
+ "seconds": 6.3,
+ "question": "rranty: What is covered\">\nEvery lamp has a 2-year warranty from the date of delivery. The warranty covers faults in the lamp body, the wiring,\nthe switch and the lamp holder.\n</document>\n\nCustomer question: The bulb in my lamp stopped working after 14 months. Is that covered by your 2-year warranty?",
+ "reply": "{\"answer\": \"Our 2-year warranty covers faults in the lamp body, wiring, switch and lamp holder, and bulbs are not listed among them, so I can't confirm that this one is covered. A colleague will reply to you by email to advise further. If you'd like to make a claim, email support@larkfield-lamps.example with your order number, a description of the fault and a photo or short video.\", \"category\": \"warranty\", \"needs_human\": true, \"sources\": [\"04-warranty.md\"]}"
+}

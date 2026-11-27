@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:00",
+ "seconds": 6.3,
+ "question": "section=\"Returns and refunds: Refunds\">\nWe refund to the original payment method within 10 working days of receiving the return. Delivery costs of the\noriginal order are refunded only if you return the whole order within 14 days of delivery.\n</document>\n\nCustomer question: Where is my order LL99999?",
+ "reply": "{\"answer\": \"I'm sorry, I can't look up order status from here. When your order is dispatched, we email you a tracking link, and it can take up to 24 hours for the first update to appear. Delivery usually takes 2 to 4 working days after dispatch in the UK, or 4 to 8 working days in Ireland and the EU. I don't have the current status of order LL99999, so a colleague will reply to you by email.\", \"category\": \"orders\", \"needs_human\": true, \"sources\": [\"02-shipping.md\"]}"
+}

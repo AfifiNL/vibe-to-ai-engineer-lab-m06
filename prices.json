@@ -1,0 +1,10 @@
+{
+ "why": "Published API prices in US dollars per million tokens, copied from the source on the date below. Prices change: read the page again before quoting them.",
+ "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+ "read_on": "2026-11-27",
+ "models": {
+  "claude-haiku-5-5": {"name": "Claude Haiku 5.5", "input": 0.10, "output": 0.50, "note": "for prompts up to 100,000 tokens"},
+  "claude-sonnet-5-5": {"name": "Claude Sonnet 5.5", "input": 2.00, "output": 10.00},
+  "claude-opus-5-5": {"name": "Claude Opus 5.5", "input": 4.00, "output": 20.00}
+ }
+}

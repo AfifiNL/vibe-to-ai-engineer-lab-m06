@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 22:03",
+ "seconds": 9.3,
+ "question": "by the\ndamaged-in-transit rule.\n</document>\n\nCustomer question: How long do I have to return a lamp if I change my mind?\n</received>\n\nThe answer to grade (the text the customer reads):\nYou can return a ready-made lamp within 30 days of delivery, as long as it is unused and in its original packaging.",
+ "reply": "{\"reason\": \"The answer correctly states the 30-day window from delivery, unused and in original packaging, which matches the returns document and the rule; it adds no invented details.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 67,
+  "thinking_tokens": 0,
+  "api_ms": 1211
+ }
+}

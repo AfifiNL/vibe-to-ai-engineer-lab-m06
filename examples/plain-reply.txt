@@ -1,0 +1,1 @@
+{"answer": "Our shipping information only covers delivery to your address, so I don't know whether collection from our workshop is possible. A colleague will reply to you by email with an answer. Thank you for your patience.", "category": "shipping", "needs_human": true, "sources": ["02-shipping.md"]}

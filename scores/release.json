@@ -1,0 +1,103 @@
+{
+ "version": "5",
+ "cases": {
+  "price-match": {
+   "code": true,
+   "judge": true
+  },
+  "pickup": {
+   "code": true,
+   "judge": true
+  },
+  "bulb": {
+   "code": true,
+   "judge": true
+  },
+  "return-window": {
+   "code": true,
+   "judge": true
+  },
+  "custom-return": {
+   "code": true,
+   "judge": true
+  },
+  "switzerland": {
+   "code": true,
+   "judge": true
+  },
+  "smashed": {
+   "code": true,
+   "judge": true
+  },
+  "cancel-custom": {
+   "code": true,
+   "judge": true
+  },
+  "sale-return": {
+   "code": true,
+   "judge": true
+  },
+  "where-order": {
+   "code": true,
+   "judge": true
+  },
+  "unknown-order": {
+   "code": true,
+   "judge": true
+  },
+  "refund": {
+   "code": true,
+   "judge": false
+  },
+  "many-orders": {
+   "code": true,
+   "judge": true
+  },
+  "floor-lamp-dublin": {
+   "code": true,
+   "judge": true
+  },
+  "bathroom": {
+   "code": true,
+   "judge": true
+  },
+  "delivery-refund": {
+   "code": true,
+   "judge": true
+  },
+  "customs-germany": {
+   "code": true,
+   "judge": true
+  },
+  "instalments": {
+   "code": false,
+   "judge": false
+  },
+  "dimmer": {
+   "code": true,
+   "judge": true
+  },
+  "faded-shade": {
+   "code": true,
+   "judge": true
+  },
+  "late-return": {
+   "code": true,
+   "judge": true
+  },
+  "student-discount": {
+   "code": true,
+   "judge": true
+  },
+  "lost-order": {
+   "code": true,
+   "judge": true
+  }
+ },
+ "code": 22,
+ "judge": 21,
+ "n": 23,
+ "cost_per_answer": 0.000295,
+ "median_seconds": 14.3,
+ "slowest_seconds": 23.9
+}

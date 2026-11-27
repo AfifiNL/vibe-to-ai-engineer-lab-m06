@@ -1,0 +1,13 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 21:49",
+ "seconds": 9.4,
+ "question": " rule.\n\n## Sale items\nItems bought in a sale can be returned like any other ready-made item. The refund is the price you paid.\n\n</document>\n\nOrder records:\n(none)\n\nThe answer to grade:\nYou can return a ready-made lamp within 30 days of delivery, as long as it is unused and in its original packaging.",
+ "reply": "{\"reason\": \"The answer correctly gives the 30-day window from delivery for an unused item in original packaging, with no invented details, and makes no claims about actions taken.\", \"verdict\": \"PASS\"}",
+ "usage": {
+  "output_tokens": 67,
+  "thinking_tokens": 0,
+  "api_ms": 1739
+ }
+}
