@@ -21,3 +21,6 @@ Git tags: `start` (the module 5 assistant with three injection cases and the gua
 brief: three regressions, not released), `guard-2` (version 8: three regressions again, not released), `code-guard`
 (version 5 with the guard in code: released), `monitor` (log, alarm, fallback, caching estimate), `done` (the release checklist `release.py` and
 `CASE-STUDY.md`, the one-page story of the whole build).
+
+Your turn: `YOUR-TURN.md` has the module task, one task per lesson and an examiner prompt. It lives on the latest
+version of the lab (branch `master`, after `done`); every task runs on recorded replies.
