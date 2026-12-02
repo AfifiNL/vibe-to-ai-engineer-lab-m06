@@ -1,5 +1,10 @@
 # Larkfield support assistant — lab for module 6
 
+> **Get this lab with its saved steps: clone it, do not download a ZIP.** A ZIP has no saved steps, and the lessons
+> use them. `git clone https://github.com/AfifiNL/vibe-to-ai-engineer-lab-m06` (branch `master`), or in the Code tab of the Claude desktop app ask Claude: "Clone
+> https://github.com/AfifiNL/vibe-to-ai-engineer-lab-m06 into my Documents folder, then open it." You need Python 3 and git. All six labs, and where to start:
+> https://github.com/AfifiNL/vibe-to-ai-engineer-labs
+
 An invented online lamp shop, Larkfield Lamps, has an assistant that answers customer messages from the shop's own
 documents (`docs/`) and order records (`data/orders.csv`). Module 6 defends it against planted instructions (prompt
 injection), watches it while it runs, and ships it with a release checklist.
@@ -49,3 +54,4 @@ only, and the five guards are not enough for the internet. A public address stil
 - a visitor limit that knows real visitors: this one counts network addresses in memory, so many addresses get past
   it, and behind a host's proxy every visitor may share one address.
 
+Licence: MIT (`LICENSE`). Larkfield Lamps, its staff, customers and orders are invented.
