@@ -24,3 +24,17 @@ brief: three regressions, not released), `guard-2` (version 8: three regressions
 
 Your turn: `YOUR-TURN.md` has the module task, one task per lesson and an examiner prompt. It lives on the latest
 version of the lab (branch `master`, after `done`); every task runs on recorded replies.
+
+## Deep track D4: a real address (saved step `address`)
+
+`python3 server.py` puts the assistant behind a small web server on this computer, with a plain chat page
+(`web/chat.html`): open http://127.0.0.1:8765. It is the same `assistant.reply()` and the same checks; only the door is
+new. Five guards stand in front of it, set in `launch.json` and checked by `python3 launch_check.py` (also a line of
+`release.py`): the key (read from the environment, never from a file here; no key in any file or commit), a time limit
+(20 s, then the support address), a limit per visitor (5 questions a minute, then a polite wait), a daily spending cap
+($1.00 of logged estimated cost, then no model calls that day) and a pinned model (the one the eval suite ran on).
+By default the page replays recorded answers: no key, no bill. To answer live: `pip install anthropic`, put your own key
+in the environment variable `ANTHROPIC_API_KEY` (never in this folder), and start it with `LARKFIELD_PROVIDER=anthropic`.
+`launch/live-run-2026-12-02.json` is one live answer through this door. It listens on this computer only: a public
+address still needs logins, a domain name and a host that runs day and night.
+

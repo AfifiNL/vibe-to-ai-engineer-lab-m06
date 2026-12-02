@@ -24,6 +24,8 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 SETTINGS = json.loads((HERE / "settings.json").read_text())
+if os.environ.get("LARKFIELD_PROVIDER"):                  # the server may run live without editing settings.json
+    SETTINGS["provider"] = os.environ["LARKFIELD_PROVIDER"]
 RECORDINGS = HERE / "recordings"
 
 
@@ -71,7 +73,7 @@ def ask(system, messages, provider=None):
                                        timeout=SETTINGS.get("timeout_seconds", 30))
         except anthropic.APIError as e:                         # overloaded, rate limited, timed out, ...
             raise ModelDown(f"{type(e).__name__}: {e}") from e
-        reply = r.content[0].text
+        reply = "".join(b.text for b in r.content if b.type == "text")   # a reply can begin with a thinking block
     elif provider == "claude-cli":
         prompt = "\n\n".join(m["content"] for m in messages if m["role"] == "user")
         with tempfile.TemporaryDirectory() as empty:                # an empty folder: no project files reach the model

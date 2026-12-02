@@ -1,0 +1,9 @@
+{
+ "why": "The five guards between this assistant and the internet (deep track D4, 2 Dec 2026). server.py reads this file; launch_check.py checks each guard. Our own choices, set for a small shop: change them like any other setting, and run the checks.",
+ "host": "127.0.0.1",
+ "port": 8765,
+ "pinned_model": "claude-haiku-5-5",
+ "answer_within_seconds": 20,
+ "questions_per_visitor_per_minute": 5,
+ "daily_cap_usd": 1.0
+}

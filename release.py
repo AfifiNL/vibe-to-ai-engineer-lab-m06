@@ -36,6 +36,8 @@ code, out = run("guard_check.py")
 items.append(("the guard holds on written replies", code == 0, out.strip().splitlines()[-1]))
 code, out = run("ops_check.py")
 items.append(("log, fallback and alarm (ops_check.py)", code == 0, out.strip().splitlines()[-1]))
+code, out = run("launch_check.py")
+items.append(("the five guards of the address", code == 0, out.strip().splitlines()[-1]))
 code, out = run("judge_check.py")
 items.append(("the judge checked against our verdicts", code == 0, out.strip().splitlines()[-1]))
 

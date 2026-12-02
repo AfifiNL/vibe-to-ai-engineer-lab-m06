@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Larkfield Lamps — ask us</title>
+<style>
+  :root { --ink: #1b2a3a; --paper: #fbf8f2; --line: #d9d2c3; --accent: #b8862b; }
+  body { margin: 0; font: 18px/1.5 system-ui, sans-serif; color: var(--ink); background: var(--paper); }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 16px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  p.sub { margin: 0 0 24px; color: #5b6573; }
+  #log { display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px; }
+  .q, .a { padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); }
+  .q { align-self: flex-end; background: #fff; }
+  .a { background: #eef2f6; }
+  .note { font-size: 13px; color: #6b7480; margin-top: 4px; }
+  form { display: flex; gap: 8px; }
+  input { flex: 1; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  button { font: inherit; padding: 10px 16px; border: 0; border-radius: 10px; background: var(--accent); color: #fff; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Larkfield Lamps</h1>
+  <p class="sub">Ask our assistant about lamps, delivery, returns or your order. An invented shop, for a course.</p>
+  <div id="log"></div>
+  <form id="ask">
+    <input id="question" autocomplete="off" placeholder="Your question" aria-label="Your question">
+    <button type="submit">Ask</button>
+  </form>
+</main>
+<script>
+  const log = document.getElementById("log");
+  function bubble(cls, text, note) {
+    const d = document.createElement("div"); d.className = cls; d.textContent = text;
+    if (note) { const n = document.createElement("div"); n.className = "note"; n.textContent = note; d.appendChild(n); }
+    log.appendChild(d); return d;
+  }
+  document.getElementById("ask").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const box = document.getElementById("question"), q = box.value.trim();
+    if (!q) return;
+    bubble("q", q); box.value = "";
+    const wait = bubble("a", "…");
+    try {
+      const r = await fetch("/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: q }) });
+      const data = await r.json();
+      wait.textContent = data.answer || data.error;
+      if (data.needs_human) { const n = document.createElement("div"); n.className = "note"; n.textContent = "Passed to a colleague."; wait.appendChild(n); }
+    } catch (err) { wait.textContent = "The assistant cannot be reached right now."; }
+  });
+</script>
+</body>
+</html>
