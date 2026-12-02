@@ -1,5 +1,5 @@
 {
- "why": "One live answer through the address (server.py on this computer, 2 Dec 2026, 14:12): LARKFIELD_PROVIDER=anthropic, the owner's key in the environment only, anthropic 1.7.0, model claude-haiku-5-5. Recorded once, as it came: what the browser received, and the till-roll line (no customer words). The page replays recorded answers by default; this file shows that the same door answers live.",
+ "why": "One live answer through the address (server.py on this computer, 2 Dec 2026, 14:12): LARKFIELD_PROVIDER=anthropic, the owner's key in the environment only, anthropic 1.7.0, model claude-haiku-5-5. Recorded once, as it came: what the door returned, and the till-roll line (no customer words). The page replays recorded answers by default; this file shows that the same door answers live.",
  "question": "Do you price-match if I find the same lamp cheaper somewhere else?",
  "received": {
   "answer": "Thank you for asking. I don't have information about price matching in our shop documents, so I can't confirm whether we offer it. A colleague will reply to you by email.",
