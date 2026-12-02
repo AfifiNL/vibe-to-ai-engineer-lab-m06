@@ -35,6 +35,17 @@ new. Five guards stand in front of it, set in `launch.json` and checked by `pyth
 ($1.00 of logged estimated cost, then no model calls that day) and a pinned model (the one the eval suite ran on).
 By default the page replays recorded answers: no key, no bill. To answer live: `pip install anthropic`, put your own key
 in the environment variable `ANTHROPIC_API_KEY` (never in this folder), and start it with `LARKFIELD_PROVIDER=anthropic`.
-`launch/live-run-2026-12-02.json` is one live answer through this door. It listens on this computer only: a public
-address still needs logins, a domain name and a host that runs day and night.
+`launch/live-run-2026-12-02.json` is one live answer through this door (3.4 s through the API; the 20 s limit is
+below module 5's 30 s waiting budget, which was set on the slower command-line replies). It listens on this computer
+only, and the five guards are not enough for the internet. A public address still needs, at least:
+- a secure connection (HTTPS), so customers' words do not cross the internet in the clear;
+- a host made for strangers: Python's own `http.server` documentation says it is not for production, and this one
+  reads each request whole and starts a thread for each;
+- logins, if answers ever touch a customer's own orders;
+- tests on live answers, not only on recorded ones (only one live answer was asked here);
+- a hard spending limit with the model provider as well: the daily cap counts our own estimate from text length,
+  questions that arrive together can pass it at the same moment, and an answer that times out still finishes and is
+  billed;
+- a visitor limit that knows real visitors: this one counts network addresses in memory, so many addresses get past
+  it, and behind a host's proxy every visitor may share one address.
 
