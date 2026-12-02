@@ -3,8 +3,8 @@
 Which model answers is set in settings.json:
   "replay"      answers from recordings/: real replies recorded earlier, so the same question gives the same answer
                 every time (this is what the checks use; a live model can answer differently on every run)
-  "anthropic"   the Anthropic API through the official Python package (needs ANTHROPIC_API_KEY in a .env file
-                that never appears on screen)
+  "anthropic"   the Anthropic API through the official Python package (reads ANTHROPIC_API_KEY from the
+                environment; never put the key in a file in this folder)
   "claude-cli"  the Claude command line tool signed in on this computer (how the course recorded its replies)
   "down"        a model that does not answer (raises ModelDown): to test the fallback in ops_check.py
   "record-missing" replay when a recording exists; ask the Claude command line tool only for prompts that have none,
